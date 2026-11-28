@@ -14542,3 +14542,12 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-11-28,BOM,IndiGo,Adampur,6E 5932,18:55,19:28,33,Arrived
 2026-11-28,BOM,IndiGo,Deoghar,6E 536,19:35,19:30,-5,Arrived
 2026-11-28,BOM,Starlight Airline,Abu Dhabi,QP 585,19:40,19:33,-7,Arrived
+2026-11-29,BOM,Air India Express,Bhubaneswar,IX 1025,02:20,02:36,16,Arrived
+2026-11-29,BOM,IndiGo,Kochi,6E 5199,01:40,02:40,60,Arrived
+2026-11-29,BOM,flynas,Riyadh,XY 321,03:05,02:46,-19,Arrived
+2026-11-29,BOM,Qatar,Doha,QR 556,02:35,02:52,17,Arrived
+2026-11-29,BOM,IndiGo,Amsterdam,6E 22,02:30,03:03,33,Arrived
+2026-11-29,BOM,Emirates,Dubai,EK 500,02:15,03:06,51,Arrived
+2026-11-29,BOM,IndiGo,Abu Dhabi,6E 1402,03:00,03:09,9,Arrived
+2026-11-29,BOM,Virgin Atlantic,London,VS 358,02:55,03:12,17,Arrived
+2026-11-29,BOM,Air France,Paris,AF 206,03:05,03:15,10,Arrived
