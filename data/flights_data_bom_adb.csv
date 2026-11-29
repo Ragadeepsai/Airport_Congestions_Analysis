@@ -14551,3 +14551,17 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-11-29,BOM,IndiGo,Abu Dhabi,6E 1402,03:00,03:09,9,Arrived
 2026-11-29,BOM,Virgin Atlantic,London,VS 358,02:55,03:12,17,Arrived
 2026-11-29,BOM,Air France,Paris,AF 206,03:05,03:15,10,Arrived
+2026-11-29,BOM,Starlight Airline,Kolkata,QP 1251,07:55,07:53,-2,Arrived
+2026-11-29,BOM,IndiGo,Ahmedabad,6E 6285,08:25,07:58,-27,Arrived
+2026-11-29,BOM,Air India,Vasco da Gama,AI 604,08:30,08:01,-29,Arrived
+2026-11-29,BOM,IndiGo,New Delhi,6E 6218,08:25,08:04,-21,Arrived
+2026-11-29,BOM,IndiGo,Chandigarh,6E 6382,08:35,08:06,-29,Arrived
+2026-11-29,BOM,IndiGo,Naqpur,6E 6025,08:35,08:16,-19,Arrived
+2026-11-29,BOM,IndiGo,Bangalore,6E 5216,08:55,08:19,-36,Arrived
+2026-11-29,BOM,IndiGo,Coimbatore,6E 5108,08:40,08:21,-19,Arrived
+2026-11-29,BOM,Air India,Jaipur,AI 414,08:55,08:25,-30,Arrived
+2026-11-29,BOM,IndiGo,Aurangabad,6E 2153,08:45,08:27,-18,Arrived
+2026-11-29,BOM,IndiGo,Abu Dhabi,6E 1414,08:30,08:28,-2,Arrived
+2026-11-29,BOM,Air India,Chennai,AI 2779,09:05,08:32,-33,Arrived
+2026-11-29,BOM,Air India Express,Mopa,IX 2368,08:45,08:35,-10,Arrived
+2026-11-29,BOM,IndiGo,Chennai,6E 5314,09:00,08:38,-22,Arrived
