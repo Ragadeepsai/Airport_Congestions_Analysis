@@ -14565,3 +14565,17 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-11-29,BOM,Air India,Chennai,AI 2779,09:05,08:32,-33,Arrived
 2026-11-29,BOM,Air India Express,Mopa,IX 2368,08:45,08:35,-10,Arrived
 2026-11-29,BOM,IndiGo,Chennai,6E 5314,09:00,08:38,-22,Arrived
+2026-11-29,BOM,Air India,Dubai,AI 910,18:25,18:11,-14,Arrived
+2026-11-29,BOM,IndiGo,New Delhi,6E 864,17:55,18:14,19,Arrived
+2026-11-29,BOM,Starlight Airline,Siliguri,QP 1132,17:50,18:17,27,Arrived
+2026-11-29,BOM,Air India,Bangkok,AI 2353,17:50,18:19,29,Arrived
+2026-11-29,BOM,Air India,Bangalore,AI 2622,18:30,18:22,-8,Arrived
+2026-11-29,BOM,IndiGo,Chennai,6E 2125,18:05,18:25,20,Arrived
+2026-11-29,BOM,Air India Express,Mopa,IX 1293,18:40,18:31,-9,Arrived
+2026-11-29,BOM,ANA,Tokyo,NH 829,18:35,18:34,-1,Arrived
+2026-11-29,BOM,IndiGo,New Delhi,6E 327,18:40,18:37,-3,Arrived
+2026-11-29,BOM,Air India,Colombo,AI 2275,18:50,18:40,-10,Arrived
+2026-11-29,BOM,Starlight Airline,New Delhi,QP 1114,18:45,18:45,0,Arrived
+2026-11-29,BOM,Air India Express,Bangalore,IX 1548,18:40,18:49,9,Arrived
+2026-11-29,BOM,Air India,Udaipur,AI 2596,18:15,18:53,38,Arrived
+2026-11-29,BOM,Air India,New Delhi,AI 2941,18:55,19:01,6,Arrived
