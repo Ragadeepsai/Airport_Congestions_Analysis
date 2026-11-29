@@ -14579,3 +14579,13 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-11-29,BOM,Air India Express,Bangalore,IX 1548,18:40,18:49,9,Arrived
 2026-11-29,BOM,Air India,Udaipur,AI 2596,18:15,18:53,38,Arrived
 2026-11-29,BOM,Air India,New Delhi,AI 2941,18:55,19:01,6,Arrived
+2026-11-30,BOM,Virgin Atlantic,London,VS 358,02:55,03:00,5,Arrived
+2026-11-30,BOM,flynas,Riyadh,XY 321,03:05,03:26,21,Arrived
+2026-11-30,BOM,IndiGo,Dubai,6E 1456,01:40,04:00,140,Arrived
+2026-11-30,BOM,Air India Express,Bhubaneswar,IX 1025,02:20,04:07,107,Arrived
+2026-11-30,BOM,Air India Express,Muscat,IX 314,04:25,04:09,-16,Arrived
+2026-11-30,BOM,Air India,Doha,AI 2290,04:30,04:11,-19,Arrived
+2026-11-30,BOM,Air India,Bangalore,AI 3306,04:25,04:14,-11,Arrived
+2026-11-30,BOM,flydubai,Dubai,FZ 445,04:15,04:16,1,Arrived
+2026-11-30,BOM,SAS,Copenhagen,SK 969,04:30,04:20,-10,Arrived
+2026-11-30,BOM,IndiGo,Kolkata,6E 5243,04:45,04:24,-21,Arrived
