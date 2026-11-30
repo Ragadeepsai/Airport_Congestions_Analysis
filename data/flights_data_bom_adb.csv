@@ -14589,3 +14589,14 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-11-30,BOM,flydubai,Dubai,FZ 445,04:15,04:16,1,Arrived
 2026-11-30,BOM,SAS,Copenhagen,SK 969,04:30,04:20,-10,Arrived
 2026-11-30,BOM,IndiGo,Kolkata,6E 5243,04:45,04:24,-21,Arrived
+2026-11-30,BOM,IndiGo,Chennai,6E 5314,09:00,08:28,-32,Arrived
+2026-11-30,BOM,IndiGo,Aurangabad,6E 2153,08:45,08:31,-14,Arrived
+2026-11-30,BOM,Air India Express,Mopa,IX 2368,08:55,08:34,-21,Arrived
+2026-11-30,BOM,Air India,Chennai,AI 2779,09:05,08:36,-29,Arrived
+2026-11-30,BOM,Virgin Atlantic,London,VS 354,08:50,08:39,-11,Arrived
+2026-11-30,BOM,Air India,Hyderabad,AI 2626,09:10,08:43,-27,Arrived
+2026-11-30,BOM,Air India,Bangalore,AI 2402,09:05,08:46,-19,Arrived
+2026-11-30,BOM,IndiGo,New Delhi,6E 6814,09:25,08:49,-36,Arrived
+2026-11-30,BOM,IndiGo,Hyderabad,6E 5213,09:30,08:52,-38,Arrived
+2026-11-30,BOM,Starlight Airline,New Delhi,QP 1805,09:30,08:59,-31,Arrived
+2026-11-30,BOM,IndiGo,Kolkata,6E 5194,09:30,09:04,-26,Arrived
