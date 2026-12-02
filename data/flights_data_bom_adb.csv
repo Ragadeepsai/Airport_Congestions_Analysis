@@ -14630,3 +14630,12 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-01,BOM,Starlight Airline,Allahabad,QP 1124,13:35,13:00,-35,Arrived
 2026-12-01,BOM,Air India,New Delhi,AI 2945,13:25,13:05,-20,Arrived
 2026-12-01,BOM,Etihad,Abu Dhabi,EY 202,13:20,13:08,-12,Arrived
+2026-12-02,BOM,Starlight Airline,Bangalore,QP 1130,13:15,13:11,-4,Arrived
+2026-12-02,BOM,Air India,Dehradun,AI 2742,13:05,13:13,8,Arrived
+2026-12-02,BOM,Starlight Airline,Varanasi,QP 1426,13:15,13:16,1,Arrived
+2026-12-02,BOM,IndiGo,New Delhi,6E 6047,13:25,13:20,-5,Arrived
+2026-12-02,BOM,Air India Express,Sharjah,IX 320,13:30,13:22,-8,Arrived
+2026-12-02,BOM,IndiGo,Chennai,6E 5214,13:40,13:27,-13,Arrived
+2026-12-02,BOM,Air India,New Delhi,AI 2945,13:25,13:30,5,Arrived
+2026-12-02,BOM,Starlight Airline,Allahabad,QP 1124,13:35,13:31,-4,Arrived
+2026-12-02,BOM,Air India,Naqpur,AI 2680,13:50,13:34,-16,Arrived
