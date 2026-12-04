@@ -14639,3 +14639,29 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-02,BOM,Air India,New Delhi,AI 2945,13:25,13:30,5,Arrived
 2026-12-02,BOM,Starlight Airline,Allahabad,QP 1124,13:35,13:31,-4,Arrived
 2026-12-02,BOM,Air India,Naqpur,AI 2680,13:50,13:34,-16,Arrived
+2026-12-04,BOM,Air India,Singapore,AI 2106,12:50,12:51,1,Arrived
+2026-12-04,BOM,IndiGo,Jaisalmer,6E 205,13:05,12:56,-9,Arrived
+2026-12-04,BOM,Air India,Hyderabad,AI 418,12:55,12:59,4,Arrived
+2026-12-04,BOM,Starlight Airline,Lucknow,QP 1130,13:20,13:02,-18,Arrived
+2026-12-04,BOM,Air India Express,Sharjah,IX 320,13:30,13:05,-25,Arrived
+2026-12-04,BOM,Air India,Ahmedabad,AI 2848,13:35,13:08,-27,Arrived
+2026-12-04,BOM,IndiGo,New Delhi,6E 6047,13:25,13:11,-14,Arrived
+2026-12-04,BOM,Air India,Kolkata,AI 2772,13:30,13:13,-17,Arrived
+2026-12-04,BOM,Starlight Airline,Allahabad,QP 1124,13:35,13:21,-14,Arrived
+2026-12-04,BOM,IndiGo,Chennai,6E 5214,13:40,13:24,-16,Arrived
+2026-12-04,BOM,Etihad,Abu Dhabi,EY 202,13:20,13:27,7,Arrived
+2026-12-04,BOM,IndiGo,Lucknow,6E 2238,13:35,13:30,-5,Arrived
+2026-12-04,BOM,Air India,Dehradun,AI 2742,13:05,13:33,28,Arrived
+2026-12-04,BOM,IndiGo,Siliguri,6E 5275,13:10,13:35,25,Arrived
+2026-12-04,BOM,Air India,New Delhi,AI 2945,13:25,13:39,14,Arrived
+2026-12-04,BOM,Air India,Naqpur,AI 2680,13:50,13:43,-7,Arrived
+2026-12-04,BOM,IndiGo,Bangalore,6E 5069,14:15,13:47,-28,Arrived
+2026-12-04,BOM,Air India Express,Ranchi,IX 1238,13:25,13:52,27,Arrived
+2026-12-04,BOM,Air India,Jaisalmer,AI 2564,14:20,13:59,-21,Arrived
+2026-12-04,BOM,IndiGo,New Delhi,6E 6051,14:10,14:04,-6,Arrived
+2026-12-04,BOM,Emirates,Dubai,EK 506,13:55,14:09,14,Arrived
+2026-12-04,BOM,Air India,Udaipur,AI 2580,14:30,14:12,-18,Arrived
+2026-12-04,BOM,IndiGo,Singapore,6E 1340,14:20,14:15,-5,Arrived
+2026-12-04,BOM,IndiGo,Hyderabad,6E 5384,14:15,14:18,3,Arrived
+2026-12-04,BOM,IndiGo,Rajkot,6E 2283,14:15,14:24,9,Arrived
+2026-12-04,BOM,Air India,Bangalore,AI 2630,14:35,14:27,-8,Arrived
