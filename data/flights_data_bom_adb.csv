@@ -14665,3 +14665,35 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-04,BOM,IndiGo,Hyderabad,6E 5384,14:15,14:18,3,Arrived
 2026-12-04,BOM,IndiGo,Rajkot,6E 2283,14:15,14:24,9,Arrived
 2026-12-04,BOM,Air India,Bangalore,AI 2630,14:35,14:27,-8,Arrived
+2026-12-04,BOM,Air India,Rajkot,AI 2490,23:05,23:31,26,Arrived
+2026-12-04,BOM,Air India Express,New Delhi,IX 1235,23:10,23:33,23,Arrived
+2026-12-04,BOM,IndiGo,Naqpur,6E 806,22:20,23:36,76,Arrived
+2026-12-04,BOM,Air France,Paris,AF 218,23:55,23:38,-17,Arrived
+2026-12-04,BOM,IndiGo,Mangalore,6E 5021,22:50,23:40,50,Arrived
+2026-12-04,BOM,IndiGo,New Delhi,6E 853,23:25,23:43,18,Arrived
+2026-12-04,BOM,Thai Vietjet Air,Bangkok,VZ 760,23:50,23:45,-5,Arrived
+2026-12-05,BOM,IndiGo,Phuket,6E 1312,00:20,23:48,-32,Arrived
+2026-12-04,BOM,Air India Express,Coimbatore,IX 2214,23:15,23:51,36,Arrived
+2026-12-05,BOM,Air India,Dubai,AI 912,00:35,23:53,-42,Arrived
+2026-12-04,BOM,IndiGo,Jabalpur,6E 792,21:40,23:56,136,Arrived
+2026-12-04,BOM,Lufthansa,Munich,LH 766,23:55,23:58,3,Arrived
+2026-12-05,BOM,IndiGo,Istanbul,6E 18,00:05,00:01,-4,Arrived
+2026-12-04,BOM,Alliance Air,Jalgaon,9I 602,21:35,00:04,149,Arrived
+2026-12-04,BOM,Air India,Hyderabad,AI 2699,23:50,00:06,16,Arrived
+2026-12-04,BOM,Air India,New Delhi,AI 2957,23:00,00:09,69,Arrived
+2026-12-05,BOM,Air India,Gannavaram,AI 599,00:05,00:12,7,Arrived
+2026-12-05,BOM,KLM,Amsterdam,KL 877,00:30,00:13,-17,Arrived
+2026-12-04,BOM,IndiGo,Gannavaram,6E 5127,22:15,00:16,121,Arrived
+2026-12-04,BOM,IndiGo,Vadodara,6E 679,22:30,00:21,111,Arrived
+2026-12-04,BOM,Air India,Bangalore,AI 2642,23:45,00:23,38,Arrived
+2026-12-04,BOM,IndiGo,Jaipur,6E 5226,23:40,00:28,48,Arrived
+2026-12-05,BOM,IndiGo,Athens,6E 1904,00:35,00:33,-2,Arrived
+2026-12-04,BOM,Air India,New Delhi,AI 2981,23:25,00:35,70,Arrived
+2026-12-04,BOM,Air India,Naqpur,AI 2584,23:45,00:38,53,Arrived
+2026-12-05,BOM,IndiGo,Raipur,6E 5062,00:10,00:40,30,Arrived
+2026-12-04,BOM,IndiGo,Hyderabad,6E 5203,23:40,00:42,62,Arrived
+2026-12-04,BOM,Air India,Chennai,AI 436,23:15,00:44,89,Arrived
+2026-12-05,BOM,British,London,BA 139,00:15,00:45,30,Arrived
+2026-12-05,BOM,Air India,Bangkok,AI 2338,00:20,00:48,28,Arrived
+2026-12-04,BOM,Air India,New Delhi,AI 2433,23:45,00:53,68,Arrived
+2026-12-05,BOM,Cathay Pacific,Hong Kong,CX 663,00:15,00:54,39,Arrived
