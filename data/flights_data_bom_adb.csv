@@ -14732,3 +14732,11 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-05,BOM,Air India Express,Bangalore,IX 1548,18:55,18:45,-10,Arrived
 2026-12-05,BOM,Air India,Ahmedabad,AI 2446,19:05,18:48,-17,Arrived
 2026-12-05,BOM,Air India,Kochi,AI 2856,18:45,18:53,8,Arrived
+2026-12-06,BOM,flynas,Riyadh,XY 321,03:05,03:09,4,Arrived
+2026-12-06,BOM,IndiGo,Jeddah,6E 92,03:00,03:14,14,Arrived
+2026-12-06,BOM,Virgin Atlantic,London,VS 358,02:55,03:37,42,Arrived
+2026-12-06,BOM,IndiGo,Abu Dhabi,6E 1402,03:00,03:40,40,Arrived
+2026-12-06,BOM,Air India Express,Muscat,IX 314,04:25,04:13,-12,Arrived
+2026-12-06,BOM,Air India,London,AI 128,04:20,04:15,-5,Arrived
+2026-12-06,BOM,Air Astana,Almaty,KC 291,04:05,04:18,13,Arrived
+2026-12-06,BOM,Air India,Kochi,AI 2652,02:45,04:21,96,Arrived
