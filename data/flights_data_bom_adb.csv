@@ -14721,3 +14721,14 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-05,BOM,Air India Express,Jamnagar,IX 2216,10:20,09:45,-35,Arrived
 2026-12-05,BOM,IndiGo,Raipur,6E 594,10:20,09:48,-32,Arrived
 2026-12-05,BOM,IndiGo,Lucknow,6E 2052,10:30,09:52,-38,Arrived
+2026-12-05,BOM,ANA,Tokyo,NH 829,18:35,18:21,-14,Arrived
+2026-12-05,BOM,IndiGo,Chennai,6E 2125,18:05,18:24,19,Arrived
+2026-12-05,BOM,IndiGo,Dhaka,6E 1116,18:20,18:27,7,Arrived
+2026-12-05,BOM,Air India,Bangkok,AI 2353,17:50,18:29,39,Arrived
+2026-12-05,BOM,IndiGo,New Delhi,6E 327,18:40,18:32,-8,Arrived
+2026-12-05,BOM,Air India,Bangalore,AI 2622,18:30,18:35,5,Arrived
+2026-12-05,BOM,IndiGo,Patna,6E 2167,18:25,18:37,12,Arrived
+2026-12-05,BOM,Etihad,Abu Dhabi,EY 204,19:00,18:42,-18,Arrived
+2026-12-05,BOM,Air India Express,Bangalore,IX 1548,18:55,18:45,-10,Arrived
+2026-12-05,BOM,Air India,Ahmedabad,AI 2446,19:05,18:48,-17,Arrived
+2026-12-05,BOM,Air India,Kochi,AI 2856,18:45,18:53,8,Arrived
