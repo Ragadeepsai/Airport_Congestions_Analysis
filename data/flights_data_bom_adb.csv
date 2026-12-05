@@ -14697,3 +14697,27 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-05,BOM,Air India,Bangkok,AI 2338,00:20,00:48,28,Arrived
 2026-12-04,BOM,Air India,New Delhi,AI 2433,23:45,00:53,68,Arrived
 2026-12-05,BOM,Cathay Pacific,Hong Kong,CX 663,00:15,00:54,39,Arrived
+2026-12-05,BOM,Air India,Chennai,AI 2779,09:05,08:37,-28,Arrived
+2026-12-05,BOM,IndiGo,Abu Dhabi,6E 1414,08:30,08:40,10,Arrived
+2026-12-05,BOM,IndiGo,Chennai,6E 5314,09:00,08:42,-18,Arrived
+2026-12-05,BOM,IndiGo,Indore,6E 6184,08:10,08:46,36,Arrived
+2026-12-05,BOM,IndiGo,Aurangabad,6E 2153,08:45,08:48,3,Arrived
+2026-12-05,BOM,Air India,Bangalore,AI 2402,09:05,08:50,-15,Arrived
+2026-12-05,BOM,Air India,Indore,AI 2592,09:40,08:53,-47,Arrived
+2026-12-05,BOM,Air India,Hyderabad,AI 2626,09:10,08:55,-15,Arrived
+2026-12-05,BOM,IndiGo,Kolkata,6E 5194,09:30,08:58,-32,Arrived
+2026-12-05,BOM,IndiGo,Kochi,6E 6279,09:35,08:59,-36,Arrived
+2026-12-05,BOM,IndiGo,New Delhi,6E 6814,09:25,09:05,-20,Arrived
+2026-12-05,BOM,Saudi Arabian,Jeddah,SV 770,09:25,09:08,-17,Arrived
+2026-12-05,BOM,IndiGo,Hyderabad,6E 5213,09:30,09:10,-20,Arrived
+2026-12-05,BOM,IndiGo,Bhubaneswar,6E 5042,09:35,09:13,-22,Arrived
+2026-12-05,BOM,Starlight Airline,New Delhi,QP 1805,09:30,09:15,-15,Arrived
+2026-12-05,BOM,Air India,New Delhi,AI 2943,09:50,09:20,-30,Arrived
+2026-12-05,BOM,Emirates,Dubai,EK 504,08:30,09:24,54,Arrived
+2026-12-05,BOM,Air India,Ahmedabad,AI 494,09:50,09:27,-23,Arrived
+2026-12-05,BOM,Oman Air,Muscat,WY 201,09:45,09:29,-16,Arrived
+2026-12-05,BOM,Air India,Rajkot,AI 2786,09:45,09:33,-12,Arrived
+2026-12-05,BOM,IndiGo,Visakhapatnam,6E 6029,09:55,09:37,-18,Arrived
+2026-12-05,BOM,Air India Express,Jamnagar,IX 2216,10:20,09:45,-35,Arrived
+2026-12-05,BOM,IndiGo,Raipur,6E 594,10:20,09:48,-32,Arrived
+2026-12-05,BOM,IndiGo,Lucknow,6E 2052,10:30,09:52,-38,Arrived
