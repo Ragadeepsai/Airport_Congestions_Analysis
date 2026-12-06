@@ -8960,3 +8960,72 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-06,MAA,IndiGo,Cochin/Kochi,6E6011,19:55,19:50,-5,Arrived
 2026-12-06,MAA,IndiGo,Bengaluru,6E6208,20:20,20:01,-19,Arrived
 2026-12-06,MAA,Gulf Air,Bahrain,GF0052,20:40,20:15,-25,Arrived
+2026-12-06,MAA,Emirates,Dubai,EK0546,20:10,20:21,11,Arrived
+2026-12-06,MAA,IndiGo,Trichy,6E7358,20:15,20:26,11,Arrived
+2026-12-06,MAA,IndiGo,Delhi,6E0950,20:50,20:29,-21,Arrived
+2026-12-06,MAA,IndiGo,Guwahati,6E0597,20:35,20:33,-2,Arrived
+2026-12-06,MAA,IndiGo,Madurai,6E2466,20:05,20:44,39,Arrived
+2026-12-06,MAA,IndiGo,Hyderabad,6E6486,21:00,20:50,-10,Arrived
+2026-12-06,MAA,IndiGo,Varanasi,6E0120,21:05,20:53,-12,Arrived
+2026-12-06,MAA,IndiGo,Navi Mumbai,6E2130,20:35,20:56,21,Arrived
+2026-12-06,MAA,IndiGo,Coimbatore,6E0659,21:10,20:59,-11,Arrived
+2026-12-06,MAA,Air India Express,Bengaluru,IX2070,21:15,21:02,-13,Arrived
+2026-12-06,MAA,IndiGo,Kolkata,6E0723,21:05,21:05,0,Arrived
+2026-12-06,MAA,Air India,Delhi,AI2503,21:25,21:11,-14,Arrived
+2026-12-06,MAA,Air India,Mumbai,AI0435,20:10,21:14,64,Arrived
+2026-12-06,MAA,IndiGo,Bengaluru,6E2506,21:35,21:18,-17,Arrived
+2026-12-06,MAA,IndiGo,Bangkok,6E1386,21:20,21:30,10,Arrived
+2026-12-06,MAA,IndiGo,Hyderabad,6E2446,21:55,21:34,-21,Arrived
+2026-12-06,MAA,IndiGo,Trichy,6E7350,21:20,21:41,21,Arrived
+2026-12-06,MAA,IndiGo,Thoothukudi,6E7322,21:50,21:59,9,Arrived
+2026-12-06,MAA,IndiGo,Bengaluru,6E6077,22:35,22:08,-27,Arrived
+2026-12-06,MAA,IndiGo,Kolkata,6E6661,22:10,22:12,2,Arrived
+2026-12-06,MAA,IndiGo,Goa,6E0589,22:35,22:15,-20,Arrived
+2026-12-06,MAA,IndiGo,Calicut,6E7338,22:45,22:32,-13,Arrived
+2026-12-06,MAA,IndiGo,Raipur,6E2002,22:45,22:37,-8,Arrived
+2026-12-06,MAA,IndiGo,Coimbatore,6E6315,22:50,22:41,-9,Arrived
+2026-12-06,MAA,IndiGo,Hyderabad,6E6617,23:00,22:44,-16,Arrived
+2026-12-06,MAA,IndiGo,Delhi,6E6341,23:05,22:47,-18,Arrived
+2026-12-06,MAA,Sri Lankan Airlines,Colombo,UL0123,19:55,22:50,175,Arrived
+2026-12-06,MAA,IndiGo,Vijayawada,6E7302,22:05,22:54,49,Arrived
+2026-12-06,MAA,Singapore Airlines,Singapore,SQ0528,22:10,22:56,46,Arrived
+2026-12-06,MAA,Scoot  Tiger Air Pvt Ltd,Singapore,TR0778,22:50,23:02,12,Arrived
+2026-12-06,MAA,IndiGo,Cochin/Kochi,6E0387,23:00,23:05,5,Arrived
+2026-12-06,MAA,Air India Express,Singapore,IX0629,22:40,23:09,29,Arrived
+2026-12-06,MAA,IndiGo,Trivandrum,6E6959,22:25,23:11,46,Arrived
+2026-12-06,MAA,Thai Airasia,Don Muang International Bangkok,FD0153,22:55,23:15,20,Arrived
+2026-12-06,MAA,IndiGo,Madurai,6E2594,23:00,23:17,17,Arrived
+2026-12-06,MAA,IndiGo,Mumbai,6E5105,20:55,23:21,146,Arrived
+2026-12-06,MAA,IndiGo,Jaipur,6E0694,23:25,23:24,-1,Arrived
+2026-12-06,MAA,Air Arabia Abu Dhabi,Abu Dhabi,3L0143,23:30,23:26,-4,Arrived
+2026-12-06,MAA,IndiGo,Lucknow,6E0518,22:40,23:29,49,Arrived
+2026-12-06,MAA,Airasia,Kuala Lumpur,AK0013,23:05,23:32,27,Arrived
+2026-12-06,MAA,IndiGo,Trichy,6E7364,23:15,23:36,21,Arrived
+2026-12-06,MAA,IndiGo,Kolkata,6E0234,23:40,23:39,-1,Arrived
+2026-12-06,MAA,Air India,Delhi,AI2835,22:50,23:41,51,Arrived
+2026-12-06,MAA,IndiGo,Bengaluru,6E6174,23:45,23:46,1,Arrived
+2026-12-06,MAA,Malaysia Airlines,Kuala Lumpur,MH0180,23:05,23:56,51,Arrived
+2026-12-07,MAA,Thai Airways,Bangkok,TG0337,00:00,00:00,0,Arrived
+2026-12-06,MAA,Air India,Mumbai,AI0639,23:50,00:05,15,Arrived
+2026-12-07,MAA,Lufthansa,Frankfurt,LH0758,00:05,00:12,7,Arrived
+2026-12-07,MAA,IndiGo,Bhubaneswar,6E0145,00:25,00:15,-10,Arrived
+2026-12-07,MAA,Cathay Pacific Airways,Hong Kong International,CX0641,00:35,00:18,-17,Arrived
+2026-12-07,MAA,IndiGo,Singapore,6E1344,00:10,00:22,12,Arrived
+2026-12-06,MAA,IndiGo,Mumbai,6E5048,22:20,00:27,127,Arrived
+2026-12-07,MAA,Air India,Delhi,AI2895,00:40,00:30,-10,Arrived
+2026-12-07,MAA,IndiGo,Mumbai,6E5235,00:20,00:41,21,Arrived
+2026-12-07,MAA,IndiGo,Pune,6E0238,01:05,00:56,-9,Arrived
+2026-12-07,MAA,Ethiopian Airlines,Addis Ababa,ET0696,01:10,01:15,5,Arrived
+2026-12-07,MAA,IndiGo,Delhi,6E6061,01:50,01:30,-20,Arrived
+2026-12-07,MAA,Qatar Airways,Doha International,QR0528,02:30,02:16,-14,Arrived
+2026-12-07,MAA,IndiGo,Doha International,6E1322,02:15,02:22,7,Arrived
+2026-12-07,MAA,Emirates,Dubai,EK0542,02:20,02:31,11,Arrived
+2026-12-07,MAA,Etihad Airways,Abu Dhabi,EY0340,02:35,02:41,6,Arrived
+2026-12-07,MAA,IndiGo,Ahmedabad,6E6539,02:15,02:50,35,Arrived
+2026-12-07,MAA,Air Arabia,Sharjah,G90471,03:00,03:22,22,Arrived
+2026-12-07,MAA,IndiGo,Colombo,6E1172,04:25,04:06,-19,Arrived
+2026-12-07,MAA,IndiGo,Pune,6E0914,03:55,04:09,14,Arrived
+2026-12-07,MAA,Gulf Air,Bahrain,GF0068,04:45,04:17,-28,Arrived
+2026-12-07,MAA,IndiGo,Delhi,6E0933,05:00,04:28,-32,Arrived
+2026-12-07,MAA,IndiGo,Pune,6E2508,05:15,04:54,-21,Arrived
+2026-12-07,MAA,Air Arabia Abu Dhabi,Abu Dhabi,3L0141,04:10,05:10,60,Arrived
