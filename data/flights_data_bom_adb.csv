@@ -14740,3 +14740,32 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-06,BOM,Air India,London,AI 128,04:20,04:15,-5,Arrived
 2026-12-06,BOM,Air Astana,Almaty,KC 291,04:05,04:18,13,Arrived
 2026-12-06,BOM,Air India,Kochi,AI 2652,02:45,04:21,96,Arrived
+2026-12-06,BOM,IndiGo,Naqpur,6E 6025,08:35,08:14,-21,Arrived
+2026-12-06,BOM,IndiGo,Aurangabad,6E 2153,08:45,08:18,-27,Arrived
+2026-12-06,BOM,IndiGo,Abu Dhabi,6E 1414,08:30,08:21,-9,Arrived
+2026-12-06,BOM,Virgin Atlantic,London,VS 354,08:50,08:23,-27,Arrived
+2026-12-06,BOM,Air India,Chennai,AI 2779,09:05,08:26,-39,Arrived
+2026-12-06,BOM,Air India,Jaipur,AI 414,08:55,08:29,-26,Arrived
+2026-12-06,BOM,Air India Express,Mopa,IX 2368,08:45,08:32,-13,Arrived
+2026-12-06,BOM,Air India,New Delhi,AI 2975,08:55,08:37,-18,Arrived
+2026-12-06,BOM,IndiGo,Bangalore,6E 5216,08:55,08:39,-16,Arrived
+2026-12-06,BOM,IndiGo,Chennai,6E 5314,09:00,08:42,-18,Arrived
+2026-12-06,BOM,Air India,Hyderabad,AI 2626,09:10,08:47,-23,Arrived
+2026-12-06,BOM,Emirates,Dubai,EK 504,08:30,08:49,19,Arrived
+2026-12-06,BOM,IndiGo,New Delhi,6E 6814,09:25,08:52,-33,Arrived
+2026-12-06,BOM,IndiGo,Kolkata,6E 5194,09:30,08:55,-35,Arrived
+2026-12-06,BOM,Air India,Frankfurt-am-Main,AI 2028,09:30,08:57,-33,Arrived
+2026-12-06,BOM,Starlight Airline,New Delhi,QP 1805,09:30,09:00,-30,Arrived
+2026-12-06,BOM,IndiGo,Bhubaneswar,6E 5042,09:35,09:03,-32,Arrived
+2026-12-06,BOM,IndiGo,Kochi,6E 6279,09:35,09:06,-29,Arrived
+2026-12-06,BOM,IndiGo,Hyderabad,6E 5213,09:30,09:09,-21,Arrived
+2026-12-06,BOM,Air India,Indore,AI 2592,09:40,09:11,-29,Arrived
+2026-12-06,BOM,Air India,Bangalore,AI 2402,09:05,09:22,17,Arrived
+2026-12-06,BOM,IndiGo,Visakhapatnam,6E 6029,09:55,09:25,-30,Arrived
+2026-12-06,BOM,Oman Air,Muscat,WY 201,09:45,09:31,-14,Arrived
+2026-12-06,BOM,Air India,Rajkot,AI 2786,09:45,09:34,-11,Arrived
+2026-12-06,BOM,IndiGo,Trivandrum,6E 627,09:40,09:42,2,Arrived
+2026-12-06,BOM,Air India Express,Jamnagar,IX 2216,10:20,09:46,-34,Arrived
+2026-12-06,BOM,IndiGo,New Delhi,6E 320,10:15,09:48,-27,Arrived
+2026-12-06,BOM,Air India,New Delhi,AI 2943,09:55,09:51,-4,Arrived
+2026-12-06,BOM,Air India,Ahmedabad,AI 494,09:50,09:54,4,Arrived
