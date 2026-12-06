@@ -14769,3 +14769,27 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-06,BOM,IndiGo,New Delhi,6E 320,10:15,09:48,-27,Arrived
 2026-12-06,BOM,Air India,New Delhi,AI 2943,09:55,09:51,-4,Arrived
 2026-12-06,BOM,Air India,Ahmedabad,AI 494,09:50,09:54,4,Arrived
+2026-12-06,BOM,Air India,Udaipur,AI 2596,18:15,18:20,5,Arrived
+2026-12-06,BOM,Air India,Bangkok,AI 2353,17:50,18:23,33,Arrived
+2026-12-06,BOM,IndiGo,Bangalore,6E 5031,18:10,18:26,16,Arrived
+2026-12-06,BOM,IndiGo,Indore,6E 2389,18:05,18:28,23,Arrived
+2026-12-06,BOM,IndiGo,New Delhi,6E 327,18:40,18:34,-6,Arrived
+2026-12-06,BOM,Starlight Airline,New Delhi,QP 1114,18:45,18:37,-8,Arrived
+2026-12-06,BOM,IndiGo,Darbhanga,6E 2665,15:50,18:39,169,Arrived
+2026-12-06,BOM,Air India,Bangalore,AI 2622,18:30,18:45,15,Arrived
+2026-12-06,BOM,IndiGo,Allahabad,6E 6938,17:45,18:48,63,Arrived
+2026-12-06,BOM,Air India,Vasco da Gama,AI 2746,18:50,18:49,-1,Arrived
+2026-12-06,BOM,Air India,Colombo,AI 2275,18:50,18:55,5,Arrived
+2026-12-06,BOM,Air India,New Delhi,AI 2941,18:55,18:58,3,Arrived
+2026-12-06,BOM,Air India,Kochi,AI 2856,18:45,19:00,15,Arrived
+2026-12-06,BOM,Starlight Airline,Varanasi,QP 1428,18:45,19:02,17,Arrived
+2026-12-06,BOM,IndiGo,Patna,6E 2167,18:25,19:04,39,Arrived
+2026-12-06,BOM,IndiGo,Coimbatore,6E 5113,19:05,19:08,3,Arrived
+2026-12-06,BOM,Air India,Hyderabad,AI 2447,19:15,19:12,-3,Arrived
+2026-12-06,BOM,Etihad,Abu Dhabi,EY 204,19:00,19:13,13,Arrived
+2026-12-06,BOM,Air India,New Delhi,AI 441,19:30,19:16,-14,Arrived
+2026-12-06,BOM,Air India,Bhuj,AI 2754,18:25,19:21,56,Arrived
+2026-12-06,BOM,IndiGo,Mangalore,6E 6523,18:50,19:22,32,Arrived
+2026-12-06,BOM,IndiGo,Ahmedabad,6E 5139,19:05,19:25,20,Arrived
+2026-12-06,BOM,Air India Express,Bangalore,IX 1548,18:55,19:29,34,Arrived
+2026-12-06,BOM,Air India,Ahmedabad,AI 2446,19:05,19:31,26,Arrived
