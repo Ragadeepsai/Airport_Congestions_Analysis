@@ -14831,3 +14831,28 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-07,BOM,Air India,Jaipur,AI 2640,10:30,09:57,-33,Arrived
 2026-12-07,BOM,Air India Express,Naqpur,IX 1241,10:15,10:00,-15,Arrived
 2026-12-07,BOM,IndiGo,Bangalore,6E 5051,10:10,10:02,-8,Arrived
+2026-12-08,BOM,IndiGo,Kochi,6E 6279,09:35,09:23,-12,Arrived
+2026-12-08,BOM,Air India,Ahmedabad,AI 494,09:50,09:26,-24,Arrived
+2026-12-08,BOM,IndiGo,Trivandrum,6E 627,09:40,09:29,-11,Arrived
+2026-12-08,BOM,Air India,New Delhi,AI 2943,09:55,09:32,-23,Arrived
+2026-12-08,BOM,IndiGo,Visakhapatnam,6E 6029,09:55,09:34,-21,Arrived
+2026-12-08,BOM,Emirates,Dubai,EK 504,08:30,09:36,66,Arrived
+2026-12-08,BOM,IndiGo,New Delhi,6E 320,10:15,09:44,-31,Arrived
+2026-12-08,BOM,Air India,Bhuj,AI 602,10:30,10:00,-30,Arrived
+2026-12-08,BOM,IndiGo,Indore,6E 5229,10:20,10:03,-17,Arrived
+2026-12-08,BOM,IndiGo,Bangalore,6E 5051,10:10,10:05,-5,Arrived
+2026-12-08,BOM,IndiGo,Raipur,6E 594,10:20,10:08,-12,Arrived
+2026-12-08,BOM,Air India Express,Naqpur,IX 1241,10:15,10:11,-4,Arrived
+2026-12-08,BOM,IndiGo,Vadodara,6E 6289,10:25,10:14,-11,Arrived
+2026-12-08,BOM,Air India,Rajkot,AI 2786,09:45,10:17,32,Arrived
+2026-12-08,BOM,Air India Express,Jamnagar,IX 2216,10:20,10:19,-1,Arrived
+2026-12-08,BOM,Air India,Jaipur,AI 2640,10:30,10:26,-4,Arrived
+2026-12-08,BOM,Starlight Airline,Kochi,QP 1138,10:50,10:29,-21,Arrived
+2026-12-08,BOM,Air India,Amritsar,AI 2684,10:45,10:32,-13,Arrived
+2026-12-08,BOM,IndiGo,Ahmedabad,6E 2046,10:25,10:34,9,Arrived
+2026-12-08,BOM,IndiGo,Bhopal,6E 6026,10:55,10:37,-18,Arrived
+2026-12-08,BOM,Air India,New York,AI 116,11:50,10:39,-71,Arrived
+2026-12-08,BOM,IndiGo,Lucknow,6E 2052,10:30,10:42,12,Arrived
+2026-12-08,BOM,Air India Express,Coimbatore,IX 1023,10:35,10:44,9,Arrived
+2026-12-08,BOM,IndiGo,Rajkot,6E 233,10:05,10:50,45,Arrived
+2026-12-08,BOM,Singapore,Singapore,SQ 422,10:35,10:52,17,Arrived
