@@ -14889,3 +14889,41 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-08,BOM,Air India,New Delhi,AI 2985,21:55,22:21,26,Arrived
 2026-12-08,BOM,Starlight Airline,Guwahati,QP 1142,22:25,22:24,-1,Arrived
 2026-12-08,BOM,IndiGo,Singapore,6E 1164,22:50,22:26,-24,Arrived
+2026-12-09,BOM,Starlight Airline,Guwahati,QP 1142,22:25,23:06,41,Arrived
+2026-12-09,BOM,IndiGo,Varanasi,6E 5029,22:45,23:08,23,Arrived
+2026-12-09,BOM,Air India Express,Lucknow,IX 1381,22:40,23:10,30,Arrived
+2026-12-09,BOM,Air India,Rajkot,AI 2490,23:05,23:13,8,Arrived
+2026-12-09,BOM,Air India,Dubai,AI 920,23:50,23:15,-35,Arrived
+2026-12-09,BOM,IndiGo,Durgapur,6E 5242,23:05,23:17,12,Arrived
+2026-12-09,BOM,Etihad,Abu Dhabi,EY 204,19:00,23:20,260,Arrived
+2026-12-09,BOM,IndiGo,Ahmedabad,6E 6351,22:55,23:23,28,Arrived
+2026-12-09,BOM,VietJetAir,Hanoi,VJ 907,23:40,23:26,-14,Arrived
+2026-12-09,BOM,IndiGo,Abu Dhabi,6E 1430,23:30,23:29,-1,Arrived
+2026-12-09,BOM,Air India,New Delhi,AI 2985,21:55,23:31,96,Arrived
+2026-12-09,BOM,Air India,New Delhi,AI 2957,23:00,23:32,32,Arrived
+2026-12-09,BOM,Air India,Trivandrum,AI 2656,22:55,23:35,40,Arrived
+2026-12-09,BOM,SWISS,Zurich,LX 154,22:55,23:38,43,Arrived
+2026-12-10,BOM,IndiGo,Phuket,6E 1312,00:20,23:41,-39,Arrived
+2026-12-09,BOM,IndiGo,Gannavaram,6E 5127,22:15,23:43,88,Arrived
+2026-12-09,BOM,Air India,New Delhi,AI 2981,23:25,23:47,22,Arrived
+2026-12-10,BOM,British,London,BA 139,00:15,23:50,-25,Arrived
+2026-12-09,BOM,Malindo Air,Kuala Lumpur,OD 215,22:20,23:57,97,Arrived
+2026-12-09,BOM,IndiGo,Mangalore,6E 5021,22:50,00:02,72,Arrived
+2026-12-09,BOM,Air India Express,New Delhi,IX 1235,23:10,00:03,53,Arrived
+2026-12-09,BOM,Air India,Chennai,AI 436,23:15,00:06,51,Arrived
+2026-12-09,BOM,Air France,Paris,AF 218,23:55,00:09,14,Arrived
+2026-12-10,BOM,Air India,Gannavaram,AI 599,00:05,00:11,6,Arrived
+2026-12-09,BOM,Thai Vietjet Air,Bangkok,VZ 760,23:50,00:13,23,Arrived
+2026-12-10,BOM,Air India,Bangkok,AI 2338,00:20,00:16,-4,Arrived
+2026-12-09,BOM,Air India Express,Mopa,IX 1293,18:40,00:19,339,Arrived
+2026-12-09,BOM,Air India Express,Coimbatore,IX 2214,23:15,00:21,66,Arrived
+2026-12-09,BOM,IndiGo,New Delhi,6E 853,23:25,00:24,59,Arrived
+2026-12-09,BOM,Air India,Hyderabad,AI 2699,23:50,00:27,37,Arrived
+2026-12-10,BOM,KLM,Amsterdam,KL 877,00:30,00:28,-2,Arrived
+2026-12-10,BOM,IndiGo,Athens,6E 1904,00:35,00:32,-3,Arrived
+2026-12-09,BOM,IndiGo,Vadodara,6E 679,22:30,00:34,124,Arrived
+2026-12-09,BOM,Air India,Kolkata,AI 2528,23:35,00:37,62,Arrived
+2026-12-10,BOM,Cathay Pacific,Hong Kong,CX 663,00:15,00:39,24,Arrived
+2026-12-09,BOM,Air India,Naqpur,AI 2584,23:45,00:42,57,Arrived
+2026-12-10,BOM,Saudi Arabian,Jeddah,SV 772,00:50,00:44,-6,Arrived
+2026-12-10,BOM,IndiGo,Raipur,6E 5062,00:10,00:46,36,Arrived
