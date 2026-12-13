@@ -15007,3 +15007,28 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-12,BOM,Air India,Dubai,AI 910,18:05,17:47,-18,Arrived
 2026-12-12,BOM,IndiGo,Chennai,6E 2125,18:05,17:53,-12,Arrived
 2026-12-12,BOM,IndiGo,Indore,6E 2389,18:05,17:55,-10,Arrived
+2026-12-13,BOM,British,London,BA 199,11:10,10:40,-30,Arrived
+2026-12-13,BOM,Air India,New York,AI 116,11:50,10:43,-67,Arrived
+2026-12-13,BOM,SpiceJet,New York,SG 476,11:50,10:43,-67,Arrived
+2026-12-13,BOM,IndiGo,Udaipur,6E 5028,10:35,10:46,11,Arrived
+2026-12-13,BOM,IndiGo,Bangalore,6E 5051,10:10,10:49,39,Arrived
+2026-12-13,BOM,Air India,Amritsar,AI 2684,10:45,10:51,6,Arrived
+2026-12-13,BOM,IndiGo,New Delhi,6E 675,11:10,10:54,-16,Arrived
+2026-12-13,BOM,IndiGo,Mopa,6E 5018,11:20,10:56,-24,Arrived
+2026-12-13,BOM,Air India Express,New Delhi,IX 1056,11:40,10:59,-41,Arrived
+2026-12-13,BOM,IndiGo,Hyderabad,6E 6364,11:15,11:01,-14,Arrived
+2026-12-13,BOM,Air India Express,Jaipur,IX 1359,11:20,11:03,-17,Arrived
+2026-12-13,BOM,Air India,London,AI 130,11:25,11:06,-19,Arrived
+2026-12-13,BOM,Starlight Airline,Ahmedabad,QP 1102,11:20,11:08,-12,Arrived
+2026-12-13,BOM,Air India,Kochi,AI 2788,11:05,11:11,6,Arrived
+2026-12-13,BOM,Air India Express,Bhubaneswar,IX 1243,11:55,11:14,-41,Arrived
+2026-12-13,BOM,Air India,Bangalore,AI 2604,10:55,11:16,21,Arrived
+2026-12-13,BOM,Air India,New Delhi,AI 2963,11:15,11:18,3,Arrived
+2026-12-13,BOM,Air India,Chennai,AI 2822,11:25,11:21,-4,Arrived
+2026-12-13,BOM,IndiGo,Naqpur,6E 6282,11:00,11:23,23,Arrived
+2026-12-13,BOM,IndiGo,Bhubaneswar,6E 2304,11:45,11:26,-19,Arrived
+2026-12-13,BOM,IndiGo,Chennai,6E 5084,12:05,11:29,-36,Arrived
+2026-12-13,BOM,IndiGo,Madurai,6E 2527,12:00,11:32,-28,Arrived
+2026-12-13,BOM,IndiGo,New Delhi,6E 6107,12:05,11:37,-28,Arrived
+2026-12-13,BOM,IndiGo,Bangkok,6E 1052,11:35,11:41,6,Arrived
+2026-12-13,BOM,IndiGo,Bangalore,6E 5256,11:45,11:43,-2,Arrived
