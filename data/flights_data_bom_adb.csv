@@ -15032,3 +15032,20 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-13,BOM,IndiGo,New Delhi,6E 6107,12:05,11:37,-28,Arrived
 2026-12-13,BOM,IndiGo,Bangkok,6E 1052,11:35,11:41,6,Arrived
 2026-12-13,BOM,IndiGo,Bangalore,6E 5256,11:45,11:43,-2,Arrived
+2026-12-15,BOM,IndiGo,Abu Dhabi,6E 1402,03:00,03:20,20,Arrived
+2026-12-15,BOM,IndiGo,Dubai,6E 1456,01:40,03:57,137,Arrived
+2026-12-15,BOM,Air India,Doha,AI 2290,04:30,03:58,-32,Arrived
+2026-12-15,BOM,Air India,London,AI 128,04:20,04:01,-19,Arrived
+2026-12-15,BOM,EgyptAir,Cairo,MS 968,01:45,04:03,138,Arrived
+2026-12-15,BOM,Air India Express,Muscat,IX 314,04:25,04:09,-16,Arrived
+2026-12-15,BOM,IndiGo,Chennai,6E 1512,01:15,04:11,176,Arrived
+2026-12-15,BOM,Royal Jordanian,Amman,RJ 190,04:00,04:13,13,Arrived
+2026-12-15,BOM,IndiGo,Muscat,6E 1268,04:20,04:15,-5,Arrived
+2026-12-15,BOM,IndiGo,Kolkata,6E 5243,04:45,04:17,-28,Arrived
+2026-12-15,BOM,SalamAir,Muscat,OV 761,04:35,04:20,-15,Arrived
+2026-12-15,BOM,Air France,Paris,AF 206,03:05,04:24,79,Arrived
+2026-12-15,BOM,Kuwait,Kuwait City,KU 301,05:20,04:31,-49,Arrived
+2026-12-15,BOM,IndiGo,Medina,6E 60,04:55,04:36,-19,Arrived
+2026-12-15,BOM,Air Arabia,Sharjah,G9 405,04:15,04:42,27,Arrived
+2026-12-15,BOM,Gulf Air,Manama,GF 56,05:10,04:48,-22,Arrived
+2026-12-15,BOM,IndiGo,Bangalore,6E 5205,05:05,04:56,-9,Arrived
