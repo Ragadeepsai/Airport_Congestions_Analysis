@@ -15102,3 +15102,23 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-16,BOM,IndiGo,Doha,6E 1342,07:30,12:42,312,Arrived
 2026-12-16,BOM,IndiGo,Phuket,6E 1258,12:10,12:45,35,Arrived
 2026-12-16,BOM,IndiGo,Malé,6E 1132,12:45,12:47,2,Arrived
+2026-12-16,BOM,IndiGo,New Delhi,6E 853,23:25,00:02,37,Arrived
+2026-12-16,BOM,Air India,Naqpur,AI 2584,23:45,00:04,19,Arrived
+2026-12-17,BOM,Air India,Dubai,AI 912,00:35,00:06,-29,Arrived
+2026-12-17,BOM,IndiGo,Istanbul,6E 18,00:05,00:07,2,Arrived
+2026-12-17,BOM,British,London,BA 139,00:15,00:09,-6,Arrived
+2026-12-16,BOM,IndiGo,Naqpur,6E 806,22:20,00:13,113,Arrived
+2026-12-17,BOM,IndiGo,Athens,6E 1904,00:35,00:14,-21,Arrived
+2026-12-16,BOM,IndiGo,Jaipur,6E 5226,23:40,00:17,37,Arrived
+2026-12-16,BOM,IndiGo,Vadodara,6E 679,22:45,00:19,94,Arrived
+2026-12-16,BOM,Air India,Bangalore,AI 2642,23:45,00:21,36,Arrived
+2026-12-16,BOM,Air India,Kolkata,AI 2528,23:35,00:23,48,Arrived
+2026-12-17,BOM,KLM,Amsterdam,KL 877,00:30,00:26,-4,Arrived
+2026-12-17,BOM,Air India,Gannavaram,AI 599,00:05,00:29,24,Arrived
+2026-12-16,BOM,IndiGo,Hyderabad,6E 5203,23:40,00:31,51,Arrived
+2026-12-17,BOM,Saudi Arabian,Jeddah,SV 772,00:50,00:33,-17,Arrived
+2026-12-16,BOM,VietJetAir,Hanoi,VJ 907,23:40,00:36,56,Arrived
+2026-12-17,BOM,Cathay Pacific,Hong Kong,CX 663,00:40,00:38,-2,Arrived
+2026-12-16,BOM,Air India,New Delhi,AI 2433,23:45,00:41,56,Arrived
+2026-12-17,BOM,Starlight Airline,New Delhi,QP 1116,00:10,00:43,33,Arrived
+2026-12-16,BOM,Air France,Paris,AF 218,23:55,00:45,50,Arrived
