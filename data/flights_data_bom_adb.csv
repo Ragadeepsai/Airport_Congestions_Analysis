@@ -15122,3 +15122,13 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-16,BOM,Air India,New Delhi,AI 2433,23:45,00:41,56,Arrived
 2026-12-17,BOM,Starlight Airline,New Delhi,QP 1116,00:10,00:43,33,Arrived
 2026-12-16,BOM,Air France,Paris,AF 218,23:55,00:45,50,Arrived
+2026-12-17,BOM,Air India,New Delhi,AI 2573,07:55,07:20,-35,Arrived
+2026-12-17,BOM,IndiGo,Vasco da Gama,6E 2175,07:40,07:25,-15,Arrived
+2026-12-17,BOM,Etihad,Abu Dhabi,EY 200,07:00,07:28,28,Arrived
+2026-12-17,BOM,Ethiopian,Addis Ababa,ET 610,07:15,07:31,16,Arrived
+2026-12-17,BOM,Starlight Airline,Kolkata,QP 1251,08:00,07:35,-25,Arrived
+2026-12-17,BOM,IndiGo,Doha,6E 1342,07:30,07:38,8,Arrived
+2026-12-17,BOM,IndiGo,Indore,6E 6184,08:10,07:41,-29,Arrived
+2026-12-17,BOM,Kuwait,Kuwait City,KU 303,08:05,07:43,-22,Arrived
+2026-12-17,BOM,IndiGo,Hyderabad,6E 6196,08:15,07:46,-29,Arrived
+2026-12-17,BOM,IndiGo,Chandigarh,6E 6382,08:35,07:51,-44,Arrived
