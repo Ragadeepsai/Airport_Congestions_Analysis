@@ -15201,3 +15201,24 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-18,BOM,Air India,Patna,AI 2790,16:50,16:21,-29,Arrived
 2026-12-18,BOM,Air India Express,Jodhpur,IX 1262,16:35,16:23,-12,Arrived
 2026-12-18,BOM,IndiGo,Srinagar,6E 5068,16:25,16:27,2,Arrived
+2026-12-19,BOM,Starlight Airline,Bangalore,QP 1134,00:10,00:56,46,Arrived
+2026-12-18,BOM,Lufthansa,Munich,LH 766,23:55,00:58,63,Arrived
+2026-12-18,BOM,Thai Vietjet Air,Bangkok,VZ 760,23:50,01:01,71,Arrived
+2026-12-19,BOM,Air India,New Delhi,AI 2977,00:05,01:02,57,Arrived
+2026-12-19,BOM,IndiGo,Bhopal,6E 828,00:45,01:06,21,Arrived
+2026-12-19,BOM,IndiGo,Chennai,6E 1512,01:15,01:07,-8,Arrived
+2026-12-19,BOM,Cathay Pacific,Hong Kong,CX 663,00:40,01:09,29,Arrived
+2026-12-19,BOM,IndiGo,Chennai,6E 6225,01:15,01:12,-3,Arrived
+2026-12-19,BOM,Air India Express,Vasco da Gama,IX 1052,00:15,01:14,59,Arrived
+2026-12-19,BOM,Air India Express,Jaipur,IX 1247,00:30,01:16,46,Arrived
+2026-12-19,BOM,IndiGo,Bangalore,6E 6189,01:30,01:18,-12,Arrived
+2026-12-19,BOM,IndiGo,Kolkata,6E 5087,00:35,01:20,45,Arrived
+2026-12-19,BOM,Air India,Vasco da Gama,AI 2506,00:50,01:21,31,Arrived
+2026-12-19,BOM,Air India,New Delhi,AI 2437,00:55,01:26,31,Arrived
+2026-12-19,BOM,Air India,New Delhi,AI 2999,00:25,01:27,62,Arrived
+2026-12-19,BOM,IndiGo,New Delhi,6E 395,00:25,01:29,64,Arrived
+2026-12-19,BOM,Kuwait,Kuwait City,KU 301,01:20,01:31,11,Arrived
+2026-12-19,BOM,IndiGo,New Delhi,6E 6114,01:25,01:33,8,Arrived
+2026-12-19,BOM,Jazeera,Kuwait City,J9 401,01:35,01:36,1,Arrived
+2026-12-19,BOM,Air India,Kolkata,AI 2410,02:05,01:38,-27,Arrived
+2026-12-19,BOM,Air India,New Delhi,AI 2439,01:25,01:39,14,Arrived
