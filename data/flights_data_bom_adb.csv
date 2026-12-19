@@ -15225,3 +15225,33 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-19,BOM,flyadeal,Medina,F3 1669,06:50,06:30,-20,Arrived
 2026-12-19,BOM,IndiGo,Jaipur,6E 5282,06:55,06:35,-20,Arrived
 2026-12-19,BOM,Air India,Bangalore,AI 2811,07:15,06:47,-28,Arrived
+2026-12-19,BOM,Air India,New Delhi,AI 2951,14:55,14:41,-14,Arrived
+2026-12-19,BOM,IndiGo,Ahmedabad,6E 803,14:50,14:43,-7,Arrived
+2026-12-19,BOM,IndiGo,Phuket,6E 1258,15:15,14:46,-29,Arrived
+2026-12-19,BOM,Air India,Vasco da Gama,AI 2842,14:50,14:53,3,Arrived
+2026-12-19,BOM,Shuttle America,Mundra,S5 706,13:15,14:56,101,Arrived
+2026-12-19,BOM,IndiGo,Gwalior,6E 5265,15:05,14:58,-7,Arrived
+2026-12-19,BOM,Starlight Airline,Siliguri,QP 1144,15:45,15:01,-44,Arrived
+2026-12-19,BOM,Air India,Jaipur,AI 2782,15:20,15:04,-16,Arrived
+2026-12-19,BOM,IndiGo,Ghaziabad,6E 5175,15:35,15:06,-29,Arrived
+2026-12-19,BOM,IndiGo,Port Blair,6E 5170,15:20,15:09,-11,Arrived
+2026-12-19,BOM,Air India,New Delhi,AI 2987,15:20,15:12,-8,Arrived
+2026-12-19,BOM,IndiGo,Nairobi,6E 1734,15:25,15:14,-11,Arrived
+2026-12-19,BOM,IndiGo,Bangalore,6E 5218,15:40,15:22,-18,Arrived
+2026-12-19,BOM,IndiGo,Chennai,6E 5258,15:50,15:25,-25,Arrived
+2026-12-19,BOM,Starlight Airline,Chennai,QP 1146,16:00,15:28,-32,Arrived
+2026-12-19,BOM,IndiGo,New Delhi,6E 324,15:45,15:32,-13,Arrived
+2026-12-19,BOM,IndiGo,Dar es Salaam,6E 1852,16:00,15:35,-25,Arrived
+2026-12-19,BOM,Air India,Amritsar,AI 2998,16:00,15:38,-22,Arrived
+2026-12-19,BOM,IndiGo,Srinagar,6E 215,16:20,15:40,-40,Arrived
+2026-12-19,BOM,IndiGo,Vasco da Gama,6E 5007,14:55,15:43,48,Arrived
+2026-12-19,BOM,Air India,Hyderabad,AI 2618,15:35,15:46,11,Arrived
+2026-12-19,BOM,Air India,Bangalore,AI 2624,15:40,15:50,10,Arrived
+2026-12-19,BOM,IndiGo,Tiruchirappally,6E 2017,15:50,15:53,3,Arrived
+2026-12-19,BOM,IndiGo,Ahmedabad,6E 5160,16:05,15:56,-9,Arrived
+2026-12-19,BOM,Starlight Airline,Udaipur,QP 1156,16:10,16:03,-7,Arrived
+2026-12-19,BOM,IndiGo,Hyderabad,6E 5099,15:55,16:04,9,Arrived
+2026-12-19,BOM,IndiGo,New Delhi,6E 6022,16:25,16:07,-18,Arrived
+2026-12-19,BOM,IndiGo,Vasco da Gama,6E 262,14:50,16:10,80,Arrived
+2026-12-19,BOM,IndiGo,Bangkok,6E 1089,16:20,16:13,-7,Arrived
+2026-12-19,BOM,Air India,Newark,AI 144,13:25,16:15,170,Arrived
