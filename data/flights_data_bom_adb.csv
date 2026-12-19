@@ -15222,3 +15222,6 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-19,BOM,Jazeera,Kuwait City,J9 401,01:35,01:36,1,Arrived
 2026-12-19,BOM,Air India,Kolkata,AI 2410,02:05,01:38,-27,Arrived
 2026-12-19,BOM,Air India,New Delhi,AI 2439,01:25,01:39,14,Arrived
+2026-12-19,BOM,flyadeal,Medina,F3 1669,06:50,06:30,-20,Arrived
+2026-12-19,BOM,IndiGo,Jaipur,6E 5282,06:55,06:35,-20,Arrived
+2026-12-19,BOM,Air India,Bangalore,AI 2811,07:15,06:47,-28,Arrived
