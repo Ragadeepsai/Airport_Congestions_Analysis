@@ -15295,3 +15295,32 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-19,BOM,Air India,Kochi,AI 3337,20:55,21:23,28,Arrived
 2026-12-19,BOM,Starlight Airline,Jaipur,QP 1152,21:30,21:25,-5,Arrived
 2026-12-19,BOM,Air India Express,Vasco da Gama,IX 1214,21:00,21:28,28,Arrived
+2026-12-19,BOM,IndiGo,Patna,6E 5279,23:50,00:10,20,Arrived
+2026-12-20,BOM,Air India,New Delhi,AI 2999,00:25,00:14,-11,Arrived
+2026-12-20,BOM,Starlight Airline,New Delhi,QP 1116,00:10,00:15,5,Arrived
+2026-12-20,BOM,Air India,Bangkok,AI 2338,00:20,00:18,-2,Arrived
+2026-12-19,BOM,Air India,Bangalore,AI 2642,23:45,00:20,35,Arrived
+2026-12-20,BOM,IndiGo,Bhopal,6E 828,00:45,00:21,-24,Arrived
+2026-12-20,BOM,Starlight Airline,Bangalore,QP 1134,00:10,00:23,13,Arrived
+2026-12-20,BOM,British,London,BA 139,00:15,00:25,10,Arrived
+2026-12-20,BOM,Thai Vietjet Air,Phuket,VZ 762,00:30,00:27,-3,Arrived
+2026-12-20,BOM,IndiGo,Amritsar,6E 220,00:20,00:29,9,Arrived
+2026-12-20,BOM,IndiGo,Kolkata,6E 5087,00:35,00:31,-4,Arrived
+2026-12-20,BOM,Air India Express,Vasco da Gama,IX 1052,00:15,00:34,19,Arrived
+2026-12-20,BOM,IndiGo,New Delhi,6E 395,00:25,00:38,13,Arrived
+2026-12-20,BOM,Air India,Vasco da Gama,AI 2506,00:50,00:40,-10,Arrived
+2026-12-20,BOM,Air India Express,Jaipur,IX 1247,00:30,00:42,12,Arrived
+2026-12-20,BOM,IndiGo,Vasco da Gama,6E 6360,00:05,00:44,39,Arrived
+2026-12-20,BOM,KLM,Amsterdam,KL 877,00:30,00:46,16,Arrived
+2026-12-20,BOM,IndiGo,Chennai,6E 6225,01:15,00:48,-27,Arrived
+2026-12-20,BOM,IndiGo,Mahe Island,6E 1856,00:55,00:51,-4,Arrived
+2026-12-20,BOM,IndiGo,Bangalore,6E 6189,01:30,00:52,-38,Arrived
+2026-12-20,BOM,IndiGo,New Delhi,6E 6114,01:25,00:54,-31,Arrived
+2026-12-20,BOM,Saudi Arabian,Jeddah,SV 772,00:50,00:56,6,Arrived
+2026-12-20,BOM,Air India,New Delhi,AI 2437,00:55,00:59,4,Arrived
+2026-12-19,BOM,Lufthansa,Munich,LH 766,23:55,01:01,66,Arrived
+2026-12-20,BOM,Thai  International,Bangkok,TG 351,01:20,01:03,-17,Arrived
+2026-12-20,BOM,Cathay Pacific,Hong Kong,CX 663,00:40,01:05,25,Arrived
+2026-12-20,BOM,AZAL Azerbaijan,Baku,J2 59,01:10,01:09,-1,Arrived
+2026-12-19,BOM,IndiGo,Jaipur,6E 5226,23:40,01:11,91,Arrived
+2026-12-20,BOM,IndiGo,Chennai,6E 1512,01:15,01:14,-1,Arrived
