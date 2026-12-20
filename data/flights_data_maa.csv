@@ -11011,3 +11011,27 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-20,MAA,IndiGo,Singapore,6E1344,00:10,00:40,30,Arrived
 2026-12-20,MAA,IndiGo,Pune,6E0238,01:05,00:55,-10,Arrived
 2026-12-20,MAA,IndiGo,Delhi,6E6061,01:50,01:36,-14,Arrived
+2026-12-20,MAA,Etihad Airways,Abu Dhabi,EY0340,02:35,02:26,-9,Arrived
+2026-12-20,MAA,Qatar Airways,Doha International,QR0528,02:30,02:30,0,Arrived
+2026-12-20,MAA,Emirates,Dubai,EK0542,02:20,02:42,22,Arrived
+2026-12-20,MAA,IndiGo,Ahmedabad,6E6539,02:15,02:59,44,Arrived
+2026-12-20,MAA,IndiGo,Doha International,6E1322,02:15,03:17,62,Arrived
+2026-12-20,MAA,Kuwait Airways,Kuwait,KU0343,01:55,03:31,96,Arrived
+2026-12-20,MAA,IndiGo,Colombo,6E1172,04:25,04:01,-24,Arrived
+2026-12-20,MAA,IndiGo,Pune,6E0914,03:55,04:04,9,Arrived
+2026-12-20,MAA,Air Arabia,Sharjah,G90471,03:00,04:20,80,Arrived
+2026-12-20,MAA,Air Arabia Abu Dhabi,Abu Dhabi,3L0141,04:10,04:23,13,Arrived
+2026-12-20,MAA,IndiGo,Delhi,6E0933,05:00,04:42,-18,Arrived
+2026-12-20,MAA,IndiGo,Pune,6E2508,05:15,04:54,-21,Arrived
+2026-12-20,MAA,IndiGo,Mumbai,6E0136,06:15,05:56,-19,Arrived
+2026-12-20,MAA,Oman Air,Muscat,WY0251,06:25,06:01,-24,Arrived
+2026-12-20,MAA,British Airways,London Heathrow,BA0035,05:35,06:05,30,Arrived
+2026-12-20,MAA,Air India Express,Pune,IX2660,06:55,06:26,-29,Arrived
+2026-12-20,MAA,IndiGo,Kuala Lumpur,6E1032,07:05,06:40,-25,Arrived
+2026-12-20,MAA,Akasa Air,Mumbai,QP1145,07:00,06:46,-14,Arrived
+2026-12-20,MAA,IndiGo,Kolkata,6E0344,07:25,07:01,-24,Arrived
+2026-12-20,MAA,Airasia,Kuala Lumpur,AK0011,07:25,07:16,-9,Arrived
+2026-12-20,MAA,IndiGo,Singapore,6E1264,07:20,07:19,-1,Arrived
+2026-12-20,MAA,IndiGo,Bengaluru,6E6269,08:15,07:40,-35,Arrived
+2026-12-20,MAA,IndiGo,Delhi,6E0976,08:20,07:52,-28,Arrived
+2026-12-20,MAA,IndiGo,Bangkok,6E1056,01:55,08:00,365,Arrived
