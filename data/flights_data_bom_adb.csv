@@ -15324,3 +15324,22 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-20,BOM,AZAL Azerbaijan,Baku,J2 59,01:10,01:09,-1,Arrived
 2026-12-19,BOM,IndiGo,Jaipur,6E 5226,23:40,01:11,91,Arrived
 2026-12-20,BOM,IndiGo,Chennai,6E 1512,01:15,01:14,-1,Arrived
+2026-12-23,BOM,Ethiopian,Addis Ababa,ET 640,02:35,02:07,-28,Arrived
+2026-12-23,BOM,Air India Express,Bhubaneswar,IX 1025,02:20,02:10,-10,Arrived
+2026-12-23,BOM,IndiGo,Bangkok,6E 1060,02:20,02:11,-9,Arrived
+2026-12-23,BOM,IndiGo,Ahmedabad,6E 6267,02:15,02:13,-2,Arrived
+2026-12-23,BOM,SriLankan,Colombo,UL 141,02:10,02:15,5,Arrived
+2026-12-23,BOM,Emirates,Dubai,EK 500,02:15,02:18,3,Arrived
+2026-12-23,BOM,Etihad,Abu Dhabi,EY 206,02:05,02:20,15,Arrived
+2026-12-23,BOM,IndiGo,Bangalore,6E 6334,02:55,02:23,-32,Arrived
+2026-12-23,BOM,Air India,Kochi,AI 2652,02:45,02:26,-19,Arrived
+2026-12-23,BOM,Qatar,Doha,QR 556,02:35,02:29,-6,Arrived
+2026-12-23,BOM,IndiGo,Doha,6E 1306,02:50,02:35,-15,Arrived
+2026-12-23,BOM,IndiGo,Vasco da Gama,6E 2270,02:40,02:38,-2,Arrived
+2026-12-23,BOM,IndiGo,Abu Dhabi,6E 1402,03:00,02:40,-20,Arrived
+2026-12-23,BOM,Virgin Atlantic,London,VS 358,02:55,02:59,4,Arrived
+2026-12-23,BOM,flynas,Jeddah,XY 321,03:05,03:02,-3,Arrived
+2026-12-23,BOM,Air France,Paris,AF 206,03:05,03:04,-1,Arrived
+2026-12-23,BOM,IndiGo,Jeddah,6E 92,03:00,03:07,7,Arrived
+2026-12-23,BOM,IndiGo,Fujairah,6E 1502,04:10,03:12,-58,Arrived
+2026-12-23,BOM,IndiGo,Amsterdam,6E 22,02:30,03:15,45,Arrived
