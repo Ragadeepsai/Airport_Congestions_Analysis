@@ -15343,3 +15343,34 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-23,BOM,IndiGo,Jeddah,6E 92,03:00,03:07,7,Arrived
 2026-12-23,BOM,IndiGo,Fujairah,6E 1502,04:10,03:12,-58,Arrived
 2026-12-23,BOM,IndiGo,Amsterdam,6E 22,02:30,03:15,45,Arrived
+2026-12-23,BOM,IndiGo,Bangalore,6E 5218,15:40,16:20,40,Arrived
+2026-12-23,BOM,IndiGo,Dubai,6E 1452,17:00,16:23,-37,Arrived
+2026-12-23,BOM,IndiGo,Kolkata,6E 5227,16:50,16:26,-24,Arrived
+2026-12-23,BOM,IndiGo,Bangkok,6E 1089,16:20,16:28,8,Arrived
+2026-12-23,BOM,Air India,Udaipur,AI 2594,16:35,16:31,-4,Arrived
+2026-12-23,BOM,IndiGo,New Delhi,6E 6022,16:25,16:35,10,Arrived
+2026-12-23,BOM,Air India,Patna,AI 2790,16:50,16:39,-11,Arrived
+2026-12-23,BOM,IndiGo,Ranchi,6E 6088,16:35,16:45,10,Arrived
+2026-12-23,BOM,IndiGo,Udaipur,6E 5324,17:05,16:49,-16,Arrived
+2026-12-23,BOM,Air India,Lucknow,AI 2492,16:30,16:53,23,Arrived
+2026-12-23,BOM,IndiGo,Bangalore,6E 5351,17:40,16:57,-43,Arrived
+2026-12-23,BOM,Nepal,Kathmandu,RA 201,16:30,17:01,31,Arrived
+2026-12-23,BOM,Air India,Bangalore,AI 2854,17:25,17:03,-22,Arrived
+2026-12-23,BOM,Starlight Airline,Mopa,QP 1106,17:05,17:06,1,Arrived
+2026-12-23,BOM,Air India,Vasco da Gama,AI 2478,16:45,17:12,27,Arrived
+2026-12-23,BOM,IndiGo,Kanpur,6E 6084,16:50,17:14,24,Arrived
+2026-12-23,BOM,Air India Express,Mangalore,IX 1070,17:05,17:17,12,Arrived
+2026-12-23,BOM,Starlight Airline,Udaipur,QP 1156,16:10,17:19,69,Arrived
+2026-12-23,BOM,Air India Express,Varanasi,IX 2547,17:35,17:22,-13,Arrived
+2026-12-23,BOM,Air India,Indore,AI 2616,17:30,17:25,-5,Arrived
+2026-12-23,BOM,IndiGo,New Delhi,6E 6318,17:15,17:28,13,Arrived
+2026-12-23,BOM,Air India,Chandigarh,AI 2682,16:55,17:34,39,Arrived
+2026-12-23,BOM,Emirates,Dubai,EK 502,17:50,17:37,-13,Arrived
+2026-12-23,BOM,IndiGo,Allahabad,6E 6938,17:45,17:40,-5,Arrived
+2026-12-23,BOM,Starlight Airline,Siliguri,QP 1132,17:50,17:42,-8,Arrived
+2026-12-23,BOM,IndiGo,Kochi,6E 436,17:15,17:45,30,Arrived
+2026-12-23,BOM,Air India,New Delhi,AI 2933,17:45,17:49,4,Arrived
+2026-12-23,BOM,IndiGo,Jodhpur,6E 5155,17:05,17:54,49,Arrived
+2026-12-23,BOM,Air India,Bangkok,AI 2353,17:50,17:58,8,Arrived
+2026-12-23,BOM,IndiGo,Dhaka,6E 1116,18:20,18:00,-20,Arrived
+2026-12-23,BOM,Air India,Dubai,AI 910,18:25,18:03,-22,Arrived
