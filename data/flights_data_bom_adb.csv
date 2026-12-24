@@ -15402,3 +15402,35 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-24,BOM,Air India,London,AI 128,04:20,03:05,-75,Arrived
 2026-12-24,BOM,IndiGo,Jeddah,6E 92,03:00,03:08,8,Arrived
 2026-12-24,BOM,flynas,Ad Dammam,XY 321,03:05,03:11,6,Arrived
+2026-12-24,BOM,Kenya,Nairobi,KQ 202,01:30,07:30,360,Arrived
+2026-12-24,BOM,Royal Jordanian,Amman,RJ 192,08:05,07:34,-31,Arrived
+2026-12-24,BOM,Kuwait,Kuwait City,KU 303,08:05,07:38,-27,Arrived
+2026-12-24,BOM,IndiGo,Indore,6E 6184,08:10,07:42,-28,Arrived
+2026-12-24,BOM,Starlight Airline,Kolkata,QP 1251,08:00,07:44,-16,Arrived
+2026-12-24,BOM,IndiGo,Hyderabad,6E 6196,08:15,07:50,-25,Arrived
+2026-12-24,BOM,Air India,Vasco da Gama,AI 604,08:30,07:56,-34,Arrived
+2026-12-24,BOM,IndiGo,New Delhi,6E 6218,08:25,08:02,-23,Arrived
+2026-12-24,BOM,Air India,Ahmedabad,AI 2918,08:15,08:11,-4,Arrived
+2026-12-24,BOM,IndiGo,Coimbatore,6E 5108,08:40,08:12,-28,Arrived
+2026-12-24,BOM,IndiGo,Bangalore,6E 5216,08:55,08:17,-38,Arrived
+2026-12-24,BOM,IndiGo,Ahmedabad,6E 6285,08:25,08:20,-5,Arrived
+2026-12-24,BOM,IndiGo,Abu Dhabi,6E 1414,08:30,08:22,-8,Arrived
+2026-12-24,BOM,IndiGo,Chandigarh,6E 6382,08:35,08:25,-10,Arrived
+2026-12-24,BOM,Air India Express,Mopa,IX 2368,08:45,08:28,-17,Arrived
+2026-12-24,BOM,IndiGo,Naqpur,6E 6025,08:35,08:31,-4,Arrived
+2026-12-24,BOM,IndiGo,Aurangabad,6E 2153,08:45,08:34,-11,Arrived
+2026-12-24,BOM,Air India,Chennai,AI 2779,09:05,08:37,-28,Arrived
+2026-12-24,BOM,Air India,Jaipur,AI 414,08:55,08:40,-15,Arrived
+2026-12-24,BOM,Air India,Frankfurt-am-Main,AI 2028,09:25,08:43,-42,Arrived
+2026-12-24,BOM,Starlight Airline,Bangalore,QP 1140,08:40,08:46,6,Arrived
+2026-12-24,BOM,IndiGo,Chennai,6E 5314,09:00,08:49,-11,Arrived
+2026-12-24,BOM,Air India,Bangalore,AI 2402,09:05,08:55,-10,Arrived
+2026-12-24,BOM,Virgin Atlantic,London,VS 354,08:50,08:58,8,Arrived
+2026-12-24,BOM,Emirates,Dubai,EK 504,08:30,09:00,30,Arrived
+2026-12-24,BOM,Air India,New Delhi,AI 2429,09:20,09:04,-16,Arrived
+2026-12-24,BOM,IndiGo,Hyderabad,6E 5213,09:30,09:06,-24,Arrived
+2026-12-24,BOM,Air India,Hyderabad,AI 2626,09:10,09:09,-1,Arrived
+2026-12-24,BOM,Saudi Arabian,Jeddah,SV 770,09:25,09:12,-13,Arrived
+2026-12-24,BOM,IndiGo,Kochi,6E 6279,09:35,09:14,-21,Arrived
+2026-12-24,BOM,IndiGo,Kolkata,6E 5194,09:30,09:18,-12,Arrived
+2026-12-24,BOM,IndiGo,Bhubaneswar,6E 5042,09:35,09:20,-15,Arrived
