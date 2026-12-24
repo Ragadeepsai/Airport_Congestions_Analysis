@@ -15467,3 +15467,24 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-24,BOM,Air India,Dubai,AI 910,18:25,18:00,-25,Arrived
 2026-12-24,BOM,IndiGo,Chennai,6E 2125,18:05,18:04,-1,Arrived
 2026-12-24,BOM,Air India,Tokyo,AI 355,18:15,18:06,-9,Arrived
+2026-12-25,BOM,IndiGo,Dubai,6E 1456,01:40,01:49,9,Arrived
+2026-12-25,BOM,Starlight Airline,Kolkata,QP 1126,01:55,01:51,-4,Arrived
+2026-12-25,BOM,SriLankan,Colombo,UL 141,02:10,01:53,-17,Arrived
+2026-12-25,BOM,IndiGo,Colombo,6E 1186,02:10,01:56,-14,Arrived
+2026-12-25,BOM,Etihad,Abu Dhabi,EY 206,02:05,01:56,-9,Arrived
+2026-12-24,BOM,IndiGo,Rajahmundry,6E 5127,22:15,02:00,225,Arrived
+2026-12-25,BOM,IndiGo,Hyderabad,6E 6363,01:30,02:06,36,Arrived
+2026-12-25,BOM,Air India,Vasco da Gama,AI 2506,00:50,02:08,78,Arrived
+2026-12-25,BOM,IndiGo,Chennai,6E 1512,01:15,02:13,58,Arrived
+2026-12-25,BOM,IndiGo,New Delhi,6E 6114,01:25,02:15,50,Arrived
+2026-12-25,BOM,Air India,Kochi,AI 2652,02:45,02:17,-28,Arrived
+2026-12-25,BOM,IndiGo,Bangkok,6E 1060,02:20,02:19,-1,Arrived
+2026-12-25,BOM,Air India Express,Bhubaneswar,IX 1025,02:20,02:21,1,Arrived
+2026-12-25,BOM,Qatar,Doha,QR 556,02:35,02:24,-11,Arrived
+2026-12-25,BOM,Air India Express,Jaipur,IX 1247,00:30,02:26,116,Arrived
+2026-12-25,BOM,Air India,Kolkata,AI 2410,02:05,02:29,24,Arrived
+2026-12-25,BOM,IndiGo,Bangalore,6E 6334,02:55,02:32,-23,Arrived
+2026-12-25,BOM,IndiGo,Ahmedabad,6E 6267,02:15,02:35,20,Arrived
+2026-12-25,BOM,IndiGo,Doha,6E 1306,02:50,02:36,-14,Arrived
+2026-12-24,BOM,Air India,Singapore,AI 2108,23:25,02:39,194,Arrived
+2026-12-25,BOM,Emirates,Dubai,EK 500,02:15,02:43,28,Arrived
