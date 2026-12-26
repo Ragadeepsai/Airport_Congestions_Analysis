@@ -15572,3 +15572,14 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-26,BOM,IndiGo,Vasco da Gama,6E 5007,14:55,16:01,66,Arrived
 2026-12-26,BOM,Air India,New Delhi,AI 2951,15:55,16:03,8,Arrived
 2026-12-26,BOM,Air India Express,Jodhpur,IX 1262,16:05,16:04,-1,Arrived
+2026-12-27,BOM,IndiGo,Chennai,6E 1512,01:15,00:42,-33,Arrived
+2026-12-27,BOM,Saudi Arabian,Jeddah,SV 772,00:50,00:44,-6,Arrived
+2026-12-27,BOM,Air India Express,Jaipur,IX 1247,00:30,00:51,21,Arrived
+2026-12-27,BOM,Cathay Pacific,Hong Kong,CX 663,00:40,00:53,13,Arrived
+2026-12-27,BOM,IndiGo,New Delhi,6E 6114,01:25,00:57,-28,Arrived
+2026-12-27,BOM,IndiGo,Bangalore,6E 6189,01:30,01:02,-28,Arrived
+2026-12-27,BOM,IndiGo,Hyderabad,6E 6363,01:30,01:03,-27,Arrived
+2026-12-27,BOM,Air India,New Delhi,AI 2439,01:25,01:05,-20,Arrived
+2026-12-27,BOM,IndiGo,Kochi,6E 5199,01:40,01:07,-33,Arrived
+2026-12-27,BOM,Air India Express,Vasco da Gama,IX 1052,00:15,01:10,55,Arrived
+2026-12-27,BOM,IndiGo,Amritsar,6E 220,00:20,01:12,52,Arrived
