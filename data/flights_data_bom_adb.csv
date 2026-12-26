@@ -15561,3 +15561,14 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-26,BOM,IndiGo,New Delhi,6E 6218,08:25,08:02,-23,Arrived
 2026-12-26,BOM,Emirates,Dubai,EK 504,08:30,08:06,-24,Arrived
 2026-12-26,BOM,IndiGo,Chandigarh,6E 6382,08:35,08:09,-26,Arrived
+2026-12-26,BOM,IndiGo,Ahmedabad,6E 803,14:50,15:33,43,Arrived
+2026-12-26,BOM,Air India,Amritsar,AI 2998,16:00,15:36,-24,Arrived
+2026-12-26,BOM,Air India,Ahmedabad,AI 3343,15:15,15:42,27,Arrived
+2026-12-26,BOM,IndiGo,Tiruchirappally,6E 2017,15:50,15:44,-6,Arrived
+2026-12-26,BOM,IndiGo,Nairobi,6E 1734,15:25,15:47,22,Arrived
+2026-12-26,BOM,Air India,Hyderabad,AI 2618,15:35,15:53,18,Arrived
+2026-12-26,BOM,IndiGo,Dar es Salaam,6E 1852,16:00,15:56,-4,Arrived
+2026-12-26,BOM,IndiGo,Ahmedabad,6E 5160,16:05,15:59,-6,Arrived
+2026-12-26,BOM,IndiGo,Vasco da Gama,6E 5007,14:55,16:01,66,Arrived
+2026-12-26,BOM,Air India,New Delhi,AI 2951,15:55,16:03,8,Arrived
+2026-12-26,BOM,Air India Express,Jodhpur,IX 1262,16:05,16:04,-1,Arrived
