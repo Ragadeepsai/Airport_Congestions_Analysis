@@ -15765,3 +15765,12 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2026-12-30,BOM,Air India,New Delhi,AI 2429,09:20,08:57,-23,Arrived
 2026-12-30,BOM,IndiGo,Hyderabad,6E 5213,09:30,08:59,-31,Arrived
 2026-12-30,BOM,Saudi Arabian,Jeddah,SV 770,09:25,09:01,-24,Arrived
+2026-12-30,BOM,IndiGo,New Delhi,6E 6318,17:15,16:50,-25,Arrived
+2026-12-30,BOM,Air India,Bhuj,AI 3310,16:50,16:53,3,Arrived
+2026-12-30,BOM,Air India,Chandigarh,AI 2682,16:55,16:56,1,Arrived
+2026-12-30,BOM,Starlight Airline,Bangalore,QP 1150,17:10,16:58,-12,Arrived
+2026-12-30,BOM,Air India,Patna,AI 2790,16:50,17:01,11,Arrived
+2026-12-30,BOM,Starlight Airline,Mopa,QP 1106,17:05,17:03,-2,Arrived
+2026-12-30,BOM,Air India,Lucknow,AI 2492,16:30,17:06,36,Arrived
+2026-12-30,BOM,Air India Express,Varanasi,IX 2547,17:35,17:09,-26,Arrived
+2026-12-30,BOM,Nepal,Kathmandu,RA 201,16:30,17:12,42,Arrived
