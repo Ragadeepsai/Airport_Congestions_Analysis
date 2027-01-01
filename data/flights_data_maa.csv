@@ -12670,3 +12670,89 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2027-01-01,MAA,Air India,Mumbai,AI2739,10:00,09:46,-14,Arrived
 2027-01-01,MAA,Singapore Airlines,Singapore,SQ0524,08:45,09:49,64,Arrived
 2027-01-01,MAA,IndiGo,Cochin/Kochi,6E0539,10:15,09:52,-23,Arrived
+2027-01-01,MAA,IndiGo,Bengaluru,6E0904,10:00,10:00,0,Arrived
+2027-01-01,MAA,IndiGo,Madurai,6E2494,10:05,10:05,0,Arrived
+2027-01-01,MAA,IndiGo,Mumbai,6E5204,10:35,10:10,-25,Arrived
+2027-01-01,MAA,IndiGo,Hyderabad,6E6151,10:30,10:12,-18,Arrived
+2027-01-01,MAA,IndiGo,Guwahati,6E0927,10:20,10:16,-4,Arrived
+2027-01-01,MAA,IndiGo,Thoothukudi,6E7320,10:30,10:30,0,Arrived
+2027-01-01,MAA,Malaysia Airlines,Kuala Lumpur,MH0182,10:45,10:36,-9,Arrived
+2027-01-01,MAA,IndiGo,Bhubaneswar,6E0141,11:00,10:40,-20,Arrived
+2027-01-01,MAA,IndiGo,Colombo,6E1174,10:40,10:40,0,Arrived
+2027-01-01,MAA,IndiGo,Mangalore,6E7345,10:55,11:01,6,Arrived
+2027-01-01,MAA,IndiGo,Delhi,6E2201,11:20,11:04,-16,Arrived
+2027-01-01,MAA,IndiGo,Ahmedabad,6E6078,11:25,11:07,-18,Arrived
+2027-01-01,MAA,IndiGo,Kolkata,6E0563,11:25,11:12,-13,Arrived
+2027-01-01,MAA,Air India,Delhi,AI2523,11:40,11:26,-14,Arrived
+2027-01-01,MAA,IndiGo,Bengaluru,6E0575,11:55,11:35,-20,Arrived
+2027-01-01,MAA,IndiGo,Mumbai,6E5313,12:15,11:39,-36,Arrived
+2027-01-01,MAA,Air India Express,Singapore,IX0627,11:35,11:42,7,Arrived
+2027-01-01,MAA,IndiGo,Abu Dhabi,6E1412,11:25,11:46,21,Arrived
+2027-01-01,MAA,Air India Express,Bengaluru,IX1487,12:30,11:53,-37,Arrived
+2027-01-01,MAA,IndiGo,Coimbatore,6E6918,12:35,12:17,-18,Arrived
+2027-01-01,MAA,IndiGo,Port Blair,6E6171,12:15,12:22,7,Arrived
+2027-01-01,MAA,Akasa Air,Port Blair,QP1146,13:05,12:33,-32,Arrived
+2027-01-01,MAA,IndiGo,Singapore,6E1026,12:40,12:38,-2,Arrived
+2027-01-01,MAA,Us-Bangla Airlines,Dhaka,BS0205,12:55,12:51,-4,Arrived
+2027-01-01,MAA,IndiGo,Hyderabad,6E0289,13:00,12:59,-1,Arrived
+2027-01-01,MAA,IndiGo,Shirdi Airport,6E0448,13:35,13:02,-33,Arrived
+2027-01-01,MAA,IndiGo,Jaffna International Airport,6E1178,13:45,13:05,-40,Arrived
+2027-01-01,MAA,IndiGo,Madurai,6E2498,13:25,13:12,-13,Arrived
+2027-01-01,MAA,IndiGo,Delhi,6E0434,13:30,13:15,-15,Arrived
+2027-01-01,MAA,IndiGo,Vijayawada,6E7304,13:35,13:19,-16,Arrived
+2027-01-01,MAA,IndiGo,Coimbatore,6E0265,13:40,13:22,-18,Arrived
+2027-01-01,MAA,IndiGo,Trichy,6E7356,13:45,13:33,-12,Arrived
+2027-01-01,MAA,IndiGo,Colombo,6E1180,13:55,13:38,-17,Arrived
+2027-01-01,MAA,IndiGo,Hyderabad,6E0514,13:45,13:45,0,Arrived
+2027-01-01,MAA,IndiGo,Visakhapatnam,6E0644,14:20,13:51,-29,Arrived
+2027-01-01,MAA,Oman Air,Muscat,WY0253,14:20,13:58,-22,Arrived
+2027-01-01,MAA,IndiGo,Cochin/Kochi,6E6444,14:05,14:01,-4,Arrived
+2027-01-01,MAA,IndiGo,Salem,6E7394,13:35,14:05,30,Arrived
+2027-01-01,MAA,IndiGo,Cuddapah Airport,6E7398,14:20,14:12,-8,Arrived
+2027-01-01,MAA,IndiGo,Cochin/Kochi,6E0401,15:10,14:32,-38,Arrived
+2027-01-01,MAA,Akasa Air,Abu Dhabi,QP0587,15:00,14:36,-24,Arrived
+2027-01-01,MAA,Fits Air,Colombo,8D0943,13:15,14:39,84,Arrived
+2027-01-01,MAA,Sri Lankan Airlines,Colombo,UL0127,14:50,14:41,-9,Arrived
+2027-01-01,MAA,IndiGo,Chandigarh,6E0971,15:05,14:44,-21,Arrived
+2027-01-01,MAA,Air India,Delhi,AI2507,15:05,14:48,-17,Arrived
+2027-01-01,MAA,IndiGo,Kolkata,6E0833,15:00,14:51,-9,Arrived
+2027-01-01,MAA,IndiGo,Trivandrum,6E6169,15:10,14:54,-16,Arrived
+2027-01-01,MAA,IndiGo,Thoothukudi,6E7326,15:00,15:00,0,Arrived
+2027-01-01,MAA,IndiGo,Port Blair,6E2698,15:20,15:10,-10,Arrived
+2027-01-01,MAA,Air India,Mumbai,AI2780,15:10,15:20,10,Arrived
+2027-01-01,MAA,IndiGo,Bengaluru,6E0356,15:35,15:23,-12,Arrived
+2027-01-01,MAA,Thai Airways,Bangkok,TG0359,15:35,15:31,-4,Arrived
+2027-01-01,MAA,IndiGo,Delhi,6E6115,15:50,15:35,-15,Arrived
+2027-01-01,MAA,IndiGo,Mumbai,6E5085,15:20,15:40,20,Arrived
+2027-01-01,MAA,Air India Express,Bengaluru,IX2975,16:05,15:54,-11,Arrived
+2027-01-01,MAA,IndiGo,Bagdogra,6E0323,16:00,15:58,-2,Arrived
+2027-01-01,MAA,IndiGo,Dubai,6E1472,15:55,16:02,7,Arrived
+2027-01-01,MAA,IndiGo,Hyderabad,6E0668,16:15,16:07,-8,Arrived
+2027-01-01,MAA,IndiGo,Coimbatore,6E0571,16:45,16:23,-22,Arrived
+2027-01-01,MAA,IndiGo,Ahmedabad,6E0348,16:40,16:27,-13,Arrived
+2027-01-01,MAA,IndiGo,Patna,6E0110,17:05,16:37,-28,Arrived
+2027-01-01,MAA,IndiGo,Mysore,6E7310,17:10,16:41,-29,Arrived
+2027-01-01,MAA,IndiGo,Mumbai,6E5337,16:35,16:44,9,Arrived
+2027-01-01,MAA,IndiGo,Durgapur,6E0479,17:45,17:18,-27,Arrived
+2027-01-01,MAA,IndiGo,Kolkata,6E0892,17:30,17:23,-7,Arrived
+2027-01-01,MAA,IndiGo,Delhi,6E6091,17:50,17:29,-21,Arrived
+2027-01-01,MAA,IndiGo,Bengaluru,6E6562,17:55,17:38,-17,Arrived
+2027-01-01,MAA,IndiGo,Thoothukudi,6E7328,17:45,17:42,-3,Arrived
+2027-01-01,MAA,IndiGo,Cochin/Kochi,6E0171,17:55,17:45,-10,Arrived
+2027-01-01,MAA,IndiGo,Rajahmundry,6E7366,18:20,17:51,-29,Arrived
+2027-01-01,MAA,IndiGo,Salem,6E7396,18:15,17:57,-18,Arrived
+2027-01-01,MAA,IndiGo,Dhaka,6E1114,18:25,18:01,-24,Arrived
+2027-01-01,MAA,IndiGo,Mopa,6E6975,18:05,18:04,-1,Arrived
+2027-01-01,MAA,IndiGo,Colombo,6E1176,18:40,18:13,-27,Arrived
+2027-01-01,MAA,IndiGo,Mumbai,6E5196,18:30,18:19,-11,Arrived
+2027-01-01,MAA,Air India Express,Kolkata,IX1356,18:20,18:20,0,Arrived
+2027-01-01,MAA,Air India,Delhi,AI0537,18:35,18:27,-8,Arrived
+2027-01-01,MAA,IndiGo,Pune,6E0625,18:25,18:30,5,Arrived
+2027-01-01,MAA,IndiGo,Coimbatore,6E2124,18:30,18:34,4,Arrived
+2027-01-01,MAA,IndiGo,Hyderabad,6E0598,19:00,18:40,-20,Arrived
+2027-01-01,MAA,IndiGo,Delhi,6E2336,19:05,18:56,-9,Arrived
+2027-01-01,MAA,IndiGo,Ranchi,6E0209,19:25,19:01,-24,Arrived
+2027-01-01,MAA,IndiGo,Coimbatore,6E0280,19:20,19:06,-14,Arrived
+2027-01-01,MAA,IndiGo,Bengaluru,6E6017,19:30,19:11,-19,Arrived
+2027-01-01,MAA,IndiGo,Visakhapatnam,6E0731,20:00,19:27,-33,Arrived
+2027-01-01,MAA,IndiGo,Vijayawada,6E7306,20:25,19:32,-53,Arrived
