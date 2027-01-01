@@ -12756,3 +12756,72 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2027-01-01,MAA,IndiGo,Bengaluru,6E6017,19:30,19:11,-19,Arrived
 2027-01-01,MAA,IndiGo,Visakhapatnam,6E0731,20:00,19:27,-33,Arrived
 2027-01-01,MAA,IndiGo,Vijayawada,6E7306,20:25,19:32,-53,Arrived
+2027-01-01,MAA,Akasa Air,Pune,QP1916,19:50,19:38,-12,Arrived
+2027-01-01,MAA,Etihad Airways,Abu Dhabi,EY0346,19:50,19:42,-8,Arrived
+2027-01-01,MAA,IndiGo,Cochin/Kochi,6E6011,19:55,19:46,-9,Arrived
+2027-01-01,MAA,Sri Lankan Airlines,Colombo,UL0123,19:55,19:49,-6,Arrived
+2027-01-01,MAA,Emirates,Dubai,EK0546,20:10,19:53,-17,Arrived
+2027-01-01,MAA,IndiGo,Madurai,6E2466,20:05,20:00,-5,Arrived
+2027-01-01,MAA,IndiGo,Trichy,6E7358,20:15,20:03,-12,Arrived
+2027-01-01,MAA,IndiGo,Bengaluru,6E6208,20:20,20:07,-13,Arrived
+2027-01-01,MAA,IndiGo,Mumbai,6E5105,20:55,20:11,-44,Arrived
+2027-01-01,MAA,Gulf Air,Bahrain,GF0052,20:40,20:14,-26,Arrived
+2027-01-01,MAA,IndiGo,Hyderabad,6E6486,20:30,20:18,-12,Arrived
+2027-01-01,MAA,IndiGo,Guwahati,6E0597,20:35,20:22,-13,Arrived
+2027-01-01,MAA,IndiGo,Navi Mumbai,6E2130,20:35,20:25,-10,Arrived
+2027-01-01,MAA,IndiGo,Delhi,6E0950,20:50,20:28,-22,Arrived
+2027-01-01,MAA,IndiGo,Coimbatore,6E0659,21:10,20:42,-28,Arrived
+2027-01-01,MAA,IndiGo,Varanasi,6E0120,21:05,20:45,-20,Arrived
+2027-01-01,MAA,IndiGo,Kolkata,6E0723,21:05,20:57,-8,Arrived
+2027-01-01,MAA,IndiGo,Trichy,6E7350,21:20,21:05,-15,Arrived
+2027-01-01,MAA,Air India,Delhi,AI2503,21:25,21:09,-16,Arrived
+2027-01-01,MAA,IndiGo,Bangkok,6E1386,21:20,21:13,-7,Arrived
+2027-01-01,MAA,IndiGo,Bengaluru,6E2506,21:35,21:27,-8,Arrived
+2027-01-01,MAA,IndiGo,Hyderabad,6E2446,21:55,21:35,-20,Arrived
+2027-01-01,MAA,IndiGo,Thoothukudi,6E7322,21:50,21:48,-2,Arrived
+2027-01-01,MAA,IndiGo,Mumbai,6E5048,22:20,21:59,-21,Arrived
+2027-01-01,MAA,Singapore Airlines,Singapore,SQ0528,22:10,22:03,-7,Arrived
+2027-01-01,MAA,IndiGo,Bengaluru,6E6077,22:35,22:06,-29,Arrived
+2027-01-01,MAA,IndiGo,Goa,6E0589,22:35,22:15,-20,Arrived
+2027-01-01,MAA,IndiGo,Lucknow,6E0518,22:40,22:17,-23,Arrived
+2027-01-01,MAA,IndiGo,Trivandrum,6E6959,22:25,22:20,-5,Arrived
+2027-01-01,MAA,IndiGo,Coimbatore,6E6315,22:50,22:24,-26,Arrived
+2027-01-01,MAA,IndiGo,Raipur,6E2002,22:45,22:26,-19,Arrived
+2027-01-01,MAA,Air India,Delhi,AI2835,22:50,22:31,-19,Arrived
+2027-01-01,MAA,IndiGo,Cochin/Kochi,6E0387,23:00,22:34,-26,Arrived
+2027-01-01,MAA,IndiGo,Calicut,6E7338,22:45,22:38,-7,Arrived
+2027-01-01,MAA,IndiGo,Kolkata,6E6661,22:10,22:41,31,Arrived
+2027-01-01,MAA,IndiGo,Hyderabad,6E6617,23:00,22:44,-16,Arrived
+2027-01-01,MAA,IndiGo,Madurai,6E2594,23:00,22:47,-13,Arrived
+2027-01-01,MAA,IndiGo,Delhi,6E6341,23:05,22:49,-16,Arrived
+2027-01-01,MAA,Scoot  Tiger Air Pvt Ltd,Singapore,TR0778,22:50,22:52,2,Arrived
+2027-01-01,MAA,Air India Express,Singapore,IX0629,22:40,23:03,23,Arrived
+2027-01-01,MAA,Airasia,Kuala Lumpur,AK0013,23:05,23:06,1,Arrived
+2027-01-01,MAA,IndiGo,Trichy,6E7364,23:15,23:09,-6,Arrived
+2027-01-01,MAA,Malaysia Airlines,Kuala Lumpur,MH0180,23:05,23:12,7,Arrived
+2027-01-01,MAA,Thai Airasia,Don Muang International Bangkok,FD0153,22:55,23:15,20,Arrived
+2027-01-01,MAA,Air Arabia Abu Dhabi,Abu Dhabi,3L0143,23:30,23:21,-9,Arrived
+2027-01-01,MAA,Air India,Mumbai,AI0639,23:50,23:24,-26,Arrived
+2027-01-01,MAA,IndiGo,Bengaluru,6E6174,23:45,23:29,-16,Arrived
+2027-01-01,MAA,IndiGo,Kolkata,6E0234,23:40,23:37,-3,Arrived
+2027-01-01,MAA,IndiGo,Jaipur,6E0694,23:25,23:47,22,Arrived
+2027-01-02,MAA,Thai Airways,Bangkok,TG0337,00:00,23:52,-8,Arrived
+2027-01-02,MAA,IndiGo,Mumbai,6E5235,00:20,23:59,-21,Arrived
+2027-01-02,MAA,IndiGo,Singapore,6E1344,00:10,00:02,-8,Arrived
+2027-01-02,MAA,IndiGo,Bhubaneswar,6E0145,00:25,00:10,-15,Arrived
+2027-01-02,MAA,Air India,Delhi,AI2895,00:40,00:25,-15,Arrived
+2027-01-02,MAA,Ethiopian Airlines,Addis Ababa,ET0696,01:10,00:25,-45,Arrived
+2027-01-02,MAA,Cathay Pacific Airways,Hong Kong International,CX0641,00:35,00:33,-2,Arrived
+2027-01-02,MAA,IndiGo,Pune,6E0238,01:05,00:53,-12,Arrived
+2027-01-02,MAA,Jazeera Airways,Kuwait,J90427,00:55,00:57,2,Arrived
+2027-01-02,MAA,IndiGo,Delhi,6E6061,01:50,01:40,-10,Arrived
+2027-01-02,MAA,IndiGo,Ahmedabad,6E6539,02:15,01:48,-27,Arrived
+2027-01-02,MAA,IndiGo,Doha International,6E1322,02:15,02:05,-10,Arrived
+2027-01-02,MAA,Qatar Airways,Doha International,QR0528,02:30,02:30,0,Arrived
+2027-01-02,MAA,Etihad Airways,Abu Dhabi,EY0340,02:35,02:40,5,Arrived
+2027-01-02,MAA,Emirates,Dubai,EK0542,02:20,02:45,25,Arrived
+2027-01-02,MAA,Royal Brunei Airlines,Brunei,BI0121,03:30,03:17,-13,Arrived
+2027-01-02,MAA,IndiGo,Pune,6E0914,03:55,03:42,-13,Arrived
+2027-01-02,MAA,Air Arabia,Sharjah,G90471,03:00,03:50,50,Arrived
+2027-01-02,MAA,IndiGo,Colombo,6E1172,04:25,03:55,-30,Arrived
+2027-01-02,MAA,Air Arabia Abu Dhabi,Abu Dhabi,3L0141,04:10,04:19,9,Arrived
