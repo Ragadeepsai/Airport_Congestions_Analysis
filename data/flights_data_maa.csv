@@ -12825,3 +12825,32 @@ date,airport_code,airline,origin_city,flight_number,scheduled_time,actual_time,d
 2027-01-02,MAA,Air Arabia,Sharjah,G90471,03:00,03:50,50,Arrived
 2027-01-02,MAA,IndiGo,Colombo,6E1172,04:25,03:55,-30,Arrived
 2027-01-02,MAA,Air Arabia Abu Dhabi,Abu Dhabi,3L0141,04:10,04:19,9,Arrived
+2027-01-02,MAA,IndiGo,Delhi,6E0933,05:00,04:45,-15,Arrived
+2027-01-02,MAA,IndiGo,Pune,6E2508,05:15,04:58,-17,Arrived
+2027-01-02,MAA,Fits Air,Colombo,8D0945,05:10,05:06,-4,Arrived
+2027-01-02,MAA,British Airways,London Heathrow,BA0035,05:35,05:25,-10,Arrived
+2027-01-02,MAA,Kuwait Airways,Kuwait,KU0341,05:45,05:28,-17,Arrived
+2027-01-02,MAA,IndiGo,Mumbai,6E0136,06:15,05:41,-34,Arrived
+2027-01-02,MAA,Oman Air,Muscat,WY0251,06:25,06:06,-19,Arrived
+2027-01-02,MAA,Air India Express,Nagpur,IX2660,06:55,06:31,-24,Arrived
+2027-01-02,MAA,IndiGo,Kuala Lumpur,6E1032,07:05,06:35,-30,Arrived
+2027-01-02,MAA,Akasa Air,Mumbai,QP1145,07:00,06:51,-9,Arrived
+2027-01-02,MAA,IndiGo,Kolkata,6E0344,07:25,06:58,-27,Arrived
+2027-01-02,MAA,IndiGo,Singapore,6E1264,07:20,07:09,-11,Arrived
+2027-01-02,MAA,Airasia,Kuala Lumpur,AK0011,07:25,07:41,16,Arrived
+2027-01-02,MAA,IndiGo,Bengaluru,6E6269,08:15,07:58,-17,Arrived
+2027-01-02,MAA,IndiGo,Delhi,6E0976,08:20,08:00,-20,Arrived
+2027-01-02,MAA,Air India,Mumbai,AI2821,08:40,08:07,-33,Arrived
+2027-01-02,MAA,IndiGo,Hyderabad,6E0243,08:30,08:14,-16,Arrived
+2027-01-02,MAA,Etihad Airways,Abu Dhabi,EY0342,08:05,08:20,15,Arrived
+2027-01-02,MAA,IndiGo,Penang International Airport,6E1046,09:05,08:38,-27,Arrived
+2027-01-02,MAA,Singapore Airlines,Singapore,SQ0524,08:45,08:42,-3,Arrived
+2027-01-02,MAA,Air India,Delhi,AI2525,08:55,08:45,-10,Arrived
+2027-01-02,MAA,IndiGo,Navi Mumbai,6E2128,09:05,08:48,-17,Arrived
+2027-01-02,MAA,IndiGo,Pune,6E0159,09:05,08:52,-13,Arrived
+2027-01-02,MAA,Sri Lankan Airlines,Colombo,UL0121,08:45,08:55,10,Arrived
+2027-01-02,MAA,Myanmar Airways International (Unionair),Yangon,8M0630,08:35,08:59,24,Arrived
+2027-01-02,MAA,IndiGo,Mumbai,6E5188,09:15,09:02,-13,Arrived
+2027-01-02,MAA,IndiGo,Trivandrum,6E6603,09:15,09:04,-11,Arrived
+2027-01-02,MAA,IndiGo,Trichy,6E7352,09:35,09:08,-27,Arrived
+2027-01-02,MAA,Fits Air,Colombo,8D0941,09:15,09:11,-4,Arrived
